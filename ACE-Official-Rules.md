@@ -1,0 +1,3 @@
+In order to get a funny and balanced combat with ACE, we have some rules that are meant for that, although you are free about what you want to do, but no following it will remove the challenge of using it, besides multiple servers may use them as main rule for any ace contraption. You should not expect to follow these rules if you are building a non-combat vehicle, since these rules are meant for combats only.
+
+[RULES HERE]
