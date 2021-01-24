@@ -1,1 +1,1 @@
-Welcome to the ArmoredCombatExtended wiki!
+Welcome to the ArmoredCombatExtended wiki. Here you will find everything that you need to know about how to use this addon.
