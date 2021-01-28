@@ -1,3 +1,5 @@
-In order to get a funny and balanced combat with ACE, we have some rules that are meant for that, although you are free about what you want to do, but no following it will remove the challenge of using it, besides multiple servers may use them as main rule for any ace contraption. You should not expect to follow these rules if you are building a non-combat vehicle, since these rules are meant for combats only.
+Here will be the official ACE rules with the purpose of bring a challenge and balance when using this addon. You are free to follow or not these guidelines, but its recommended since multiple servers can use this as part of their rules.
 
-[RULES HERE]
+[RULES HERE -- Not in order and still wip]
+Tanks:
+-dont clip ace components, this is putting an engine inside an ammo, or gun clipped with ammo or engine or together, same for all ace ents. 
