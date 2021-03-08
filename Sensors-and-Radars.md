@@ -2,7 +2,7 @@ Radars types
 
 Anti-missile: special ent meant on find all flying missiles on specific area, according if radar is directional or spherical. Data is given as array, giving positions, entities and velocities.
 
-Tracking radar: This device will scan any radiation in front of itself and will provide the data as array, giving positions, entities and velocities. 
+Tracking radar: This device will scan for vehicles in front of itself and will provide the data as array, giving positions, entities and velocities. 
 
 Sensors
 
