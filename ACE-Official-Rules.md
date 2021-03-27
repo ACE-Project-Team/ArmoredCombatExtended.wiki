@@ -2,6 +2,7 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 [RULES HERE -- Not in order and still wip]
 ## For general building:
+
 -dont clip ace components, this is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents. Exceptions are when you are building inline engines (at admin discretion).
 
 -Build your armor protection with props. These are **prop_physics** and not other class ent.  
@@ -12,16 +13,20 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 3.e2 forcers (applyforce, applytorque, applyangforce, etc)
 4.setpos
 
+-Keep a reasonable design in all cases. Don´t make an unarmored turret tank or a plane able to turn 120° in 1 sec, things like that.
 
-## For Planes:
--your plane must use the pilot chair from ace (wip)
+## For all aircrafts:
+-You must use the pilot chair of ACE
+-Try to keep 
 
 ## For Tanks:
 -Keep a tonnage reasonable. The normal max ton is 60. No really 
 
 
 ## For Ships:
--wip
+-
  
 ## General Combat rules:
--dont shoot at ground vehicles that are flipped and his owner is trying to unflip it.
+
+-Don´t shoot at ground vehicles that are flipped and his owner is trying to unflip it.
+-Don´t put your guns inside of other´s vehicles just to ignore their armor.
