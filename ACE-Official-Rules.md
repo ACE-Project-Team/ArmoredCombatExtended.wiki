@@ -16,15 +16,20 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 **-Build a reasonable stuff in all cases.** Don´t make an unarmored turret tank or a plane able to turn 120° in 1 sec, things like that.
 
+**-Its not allowed to use visclip on physic parts just to bypass bullets.**
+
 ## For all aircrafts:
 **-You must use the pilot chair of ACE.**
 
 ## For Tanks:
 **-Keep a tonnage reasonable.** For the best experience, a 60 ton limit is a good deal, exceptions are applicable.
 
-## For Ships:
+## For Ships & Subs:
+-Every ship/sub should be scaled down due to map size, if not, ask an admin.
+
+## For Mechs
 -
- 
+
 ## General Combat rules:
 
 -Don´t shoot at ground vehicles that are flipped and his owner is trying to unflip it.
