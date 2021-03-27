@@ -45,5 +45,6 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 ## General Combat rules:
 
--Don´t shoot at ground vehicles that are flipped and his owner is trying to unflip it.
--Don´t put your guns inside of other´s vehicles just to ignore their armor.
+**-Don´t shoot at ground vehicles that are flipped and his owner is trying to unflip it.**
+
+**-Don´t put your guns inside of other´s vehicles just to ignore their armor.**
