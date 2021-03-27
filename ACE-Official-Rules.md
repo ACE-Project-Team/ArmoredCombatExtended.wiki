@@ -30,7 +30,7 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 **-If your vehicle is cam controlled:**
 
-- Your must have a holo that connects the hull with the turret. If not, you must use a pilot chair/Pod only in the hull, with no more than 45 degress.
+- Your must have a hole (be reasonable) that connects the hull with the turret. If not, you must use a pilot chair/Pod only in the hull, with no more than 45 degress.
 - If you wish to use a vanilla seat, it must reside in the turret.
 
 **-If your vehicle is NOT cam controlled:**
