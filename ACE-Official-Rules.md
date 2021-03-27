@@ -21,11 +21,11 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 ## For all aircrafts:
 **-You must use the pilot chair of ACE.**
 
-## For Tanks:
+## For Ground vehicles:
 **-Keep a tonnage reasonable.** For the best experience, a 60 ton limit is a good deal, exceptions are applicable.
 
 ## For Ships & Subs:
--Every ship/sub should be scaled down due to map size, if not, ask an admin.
+**-Every ship/sub should be scaled down due to map size**, if not, ask an admin.
 
 ## For Mechs
 -
