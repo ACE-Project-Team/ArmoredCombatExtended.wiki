@@ -5,7 +5,7 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 -dont clip ace components, this is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents. Exceptions are when you are building inline engines (at admin discretion).
 
--Build your armor protection with props. These are **prop_physics** and not other class ent.  
+**-Build your armor protection with props.** These are **prop_physics** and not other class ent.
 
 **- Modifying a prop using e2/starfall or other ingame script is completely illegal.** This is but not limited to:
 
