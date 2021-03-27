@@ -3,26 +3,24 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 [RULES HERE -- Not in order and still wip]
 ## For general building:
 
--dont clip ace components, this is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents. Exceptions are when you are building inline engines (at admin discretion).
+**-Don´t clip ace components**. This is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents. Exceptions are when you are building inline engines (at admin discretion).
 
 **-Build your armor protection with props.** These are **prop_physics** and not other class ent.
 
-**-Modifying a prop using either e2/starfall or other ingame script is completely illegal.** This is but not limited to:
+**-Modifying a prop using either e2/starfall or other ingame script is completely illegal.** This is but not limited to use:
 
-- propnotsolid
-- setmass
-- e2 forcers (applyforce, applytorque, applyangforce, etc)
-- setpos
+- propnotsolid()
+- setmass()
+- e2 forcers (applyforce(), applytorque(), applyangforce(), etc)
+- setpos()
 
--Keep a reasonable design in all cases. Don´t make an unarmored turret tank or a plane able to turn 120° in 1 sec, things like that.
+**-Build a reasonable stuff in all cases.** Don´t make an unarmored turret tank or a plane able to turn 120° in 1 sec, things like that.
 
 ## For all aircrafts:
--You must use the pilot chair of ACE
--Try to keep 
+**-You must use the pilot chair of ACE.**
 
 ## For Tanks:
--Keep a tonnage reasonable. The normal max ton is 60. No really 
-
+**-Keep a tonnage reasonable.** For the best experience, a 60 ton limit is a good deal, exceptions are applicable.
 
 ## For Ships:
 -
