@@ -4,7 +4,7 @@ Anti-missile: special ent meant on find all flying missiles on specific area, ac
 
 Tracking radar: This device will scan for vehicles in front of itself and will provide the data as array, giving positions, entities and velocities. 
 
-Sensors
+## Sensors
 
 Infrared Searcher: This ent will search hot targets in front of itself.
 
