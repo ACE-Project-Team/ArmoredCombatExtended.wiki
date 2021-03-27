@@ -18,13 +18,24 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 **-Build a reasonable stuff in all cases.** Don´t make an unarmored turret tank or a plane able to turn 120° in 1 sec, things like that.
 
-**-Its not allowed to use visclip on physic parts just to bypass bullets.**
+**-Its not allowed to use visclip on physic parts just to bypass bullets (i.e wheels or other physic prop)**
+
+**-Don´t fading door your internal components.**
 
 ## For all aircrafts:
 **-You must use the pilot chair of ACE.**
 
 ## For Ground vehicles:
 **-Keep a tonnage reasonable.** For the best experience, a 60 ton limit is a good deal, exceptions are applicable.
+
+**-If your vehicle is cam controlled:**
+
+- Your must have a holo that connects the hull with the turret. If not, you must use a pilot chair/Pod only in the hull, with no more than 45 degress.
+- If you wish to use a vanilla seat, it must reside in the turret.
+
+**-If your vehicle is NOT cam controlled:**
+
+- You can use any model seat since normally they require to stay in the turret.
 
 ## For Ships & Subs:
 **-Every ship/sub should be scaled down due to map size**, if not, ask an admin.
