@@ -11,5 +11,5 @@ This member will help when you are loading the gun, reduce reload times, you can
 
 
 
-*To use the crew, just link the ace ent to the designated crew, as most of ents on ace does.
+- [x] *To use the crew, just link the ace ent to the designated crew, as most of ents on ace does.
 For example: to use a gunner, just right click on gun and then another right click on gunner member.*
