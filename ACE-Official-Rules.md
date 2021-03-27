@@ -1,27 +1,27 @@
 Here will be the official ACE rules with the purpose of bring a challenge and balance when using this addon. You are free to follow or not these guidelines, but its recommended since multiple servers can use this as part of their rules.
 
 [RULES HERE -- Not in order and still wip]
-For general building:
+## For general building:
 -dont clip ace components, this is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents. Exceptions are when you are building inline engines (at admin discretion).
 
--Build your armor protection with props. These are prop_physics and not other class ent.  
+-Build your armor protection with props. These are **prop_physics** and not other class ent.  
 
--modifying prop using e2/starfall or other ingame script is illegal. This but not limited to:
+-modifying prop using e2/starfall or other ingame script is illegal. This is but not limited to:
 1.propnotsolid
 2.setmass
 3.e2 forcers (applyforce, applytorque, applyangforce, etc)
 4.setpos
 
 
-Planes:
+## For Planes:
 -your plane must use the pilot chair from ace (wip)
 
-Tanks:
--Keep a tonnage reasonable. The normal max ton is 60. 
+## For Tanks:
+-Keep a tonnage reasonable. The normal max ton is 60. No really 
 
 
-Ships:
+## For Ships:
 -wip
  
-Combat rules:
+## General Combat rules:
 -dont shoot at ground vehicles that are flipped and his owner is trying to unflip it.
