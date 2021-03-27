@@ -7,12 +7,12 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 **-Build your armor protection with props.** These are **prop_physics** and not other class ent.
 
-**- Modifying a prop using e2/starfall or other ingame script is completely illegal.** This is but not limited to:
+**-Modifying a prop using e2/starfall or other ingame script is completely illegal.** This is but not limited to:
 
-1.propnotsolid
-2.setmass
-3.e2 forcers (applyforce, applytorque, applyangforce, etc)
-4.setpos
+- propnotsolid
+- setmass
+- e2 forcers (applyforce, applytorque, applyangforce, etc)
+- setpos
 
 -Keep a reasonable design in all cases. Don´t make an unarmored turret tank or a plane able to turn 120° in 1 sec, things like that.
 
