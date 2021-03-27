@@ -7,7 +7,7 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 -Build your armor protection with props. These are **prop_physics** and not other class ent.  
 
--modifying prop using e2/starfall or other ingame script is illegal. This is but not limited to:
+-### Modifying a prop using e2/starfall or other ingame script is completely illegal. This is but not limited to:
 1.propnotsolid
 2.setmass
 3.e2 forcers (applyforce, applytorque, applyangforce, etc)
