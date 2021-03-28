@@ -14,6 +14,6 @@ The missiles and bombs are cool weapons that you can use as alternative or compl
 
 - **Wire:** this method will allow us to send missiles to specific positions according to a vector provided via wire. This cannot be confused/jammed but missile will lose control at 400 meters. 
 
-- **Laser:** this method is some similar to wire, main difference is missile can be sent to distances far than 400 meters but at the time the missile seeker is "looking at" that position. Laser guidance can be confused using flares.
+- **Laser:** this method is some similar to wire, main difference is missile can be sent to distances far than 400 meters but at the time the missile seeker is "looking at" that position. 
 
 - **AntiMissile:** this package will detect launched missiles in front of seeker and will guide the munition towards to it. SAM missiles can use this method only.
