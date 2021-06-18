@@ -1,0 +1,31 @@
+This Area was made in order to fix the most common issues that you could experiment with ACE.
+
+## Issue #1: ACE weapons don't deal damage at all.
+
+This occurs when NADMOD is not present and Damage Permission is ON. ACE needs it so damage can be dealt correctly
+
+**Solutions:** Install any CPPI compliant addon, like NADMOD: 
+
+## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
+
+There is a high possibility that you have ACF and ACE at the same time. These addons are no compatible
+
+**Solutions:** Uninstall ACF, leave ACE alone and restart your game. If errors persist, consider to contact me.
+
+## Issue #3: Im trying to get ACE using SVN and i got a error: "malformed xml no element found at line xxx"
+
+SVN tortoise tends to fail for no reason. This could be your own PC, OS version, bad svn credentials, whatever to be honest.
+
+**Solutions:** Use other method, like using GIT. This one is proven not to fail very often like svn.
+
+## Issue #4: My engines are ERRORs
+
+Something terrible has happened with your files that were not fully downloaded. Probably a error during internet connection, damaged disk, etc.
+
+**Solutions:** Depending on the issue that is causing the errors, its mandatory to fix it before to redownload it again. Download it once you ve fixed.
+
+## Issue #5: Some textures, like the engines and gearboxes, are RED and not as the usual ACF texture.
+
+Some addons, like ACF customs, overwrite some textures from main ACE, if you are using the workshop version, it will be very common that you have this issue.
+
+**Solutions:** In order to fix, we must go to ACF custom and delete the folder "engines" located at GarrysMod/garrysmod/addons/acf-custom/materials/models/engines . If you don't have ACF custom at the moment that you are experimenting this issue, you'll need to find the addon and then, remove the indicated folder.
