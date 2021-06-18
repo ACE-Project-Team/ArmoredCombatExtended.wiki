@@ -3,8 +3,8 @@ ACF always had RHA as main material for each part of a tank, meaning a limited m
 - **Rolled Homogeneus Armor (RHA):** 
 This is the default material of ACF2 on ACE, simply rolled steel made as basic armor for most of vehicles. 
 
-- **Cast:** 
-This material is a heavier and with more ductility version than RHA, resist more damage than RHA, but its armor is 50% less effective.
+- **Cast Homogeneus Armor (CHA):** 
+This material is a bit heavier and with more ductility version than RHA, resist more damage than RHA, but tends to spalling and its armor is 2% less efficient than rha.
 
 - **Ceramic:** 
 As you read it, this light property will make any prop brittle vs any shell, ideal for dealing with kinetic rounds like apds variants, but tends to break easily.
