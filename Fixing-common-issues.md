@@ -4,13 +4,13 @@ This area was made in order to fix the most common issues that you could experim
 
 This occurs when NADMOD is not present and Damage Permission is ON. ACE needs it so damage can be dealt correctly
 
-**Solutions:** Install any CPPI compliant addon, like NADMOD: 
+**Solutions:** Install any CPPI compliant addon, like NADMOD: https://steamcommunity.com/sharedfiles/filedetails/?id=159298542
 
 ## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
 
 There is a high possibility that you have ACF and ACE at the same time. These addons are no compatible
 
-**Solutions:** Uninstall ACF, leave ACE alone and restart your game. If errors persist, consider to contact me.
+**Solutions:** Uninstall ACF or any other version of it, leave ACE alone and restart your game. If errors persist, consider to contact me.
 
 ## Issue #3: Im trying to get ACE using SVN and i got a error: "malformed xml no element found at line xxx"
 
