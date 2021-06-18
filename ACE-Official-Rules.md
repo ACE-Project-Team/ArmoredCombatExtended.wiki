@@ -43,7 +43,7 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 **-Every ship/sub should be scaled down due to map size**, if not, ask an admin.
 
 ## For Mechs
--
+- Using the reasonable term into the mechs is completely acceptable. Mingy mechs are not fun to fight.
 
 ## General Combat rules:
 
