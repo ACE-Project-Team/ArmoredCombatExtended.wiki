@@ -1,18 +1,18 @@
-This area was made in order to fix the most common issues that you could experiment with ACE.
+This section was made in order to help to fix the most common issues that you could experiment with ACE.
 
 ## Issue #1: ACE weapons don't deal damage at all.
 
-This occurs when NADMOD is not present and Damage Permission is ON. ACE needs it so damage can be dealt correctly
+This occurs when ACE doesn't detect a CPPI and the Damage Permission is ON. ACE needs it so damage can be dealt correctly.
 
-**Solutions:** Install any CPPI compliant addon, like NADMOD: https://steamcommunity.com/sharedfiles/filedetails/?id=159298542
+**Solutions:** Install any CPPI compliant addon, like NADMOD: https://steamcommunity.com/sharedfiles/filedetails/?id=159298542 . Then, restart your game.
 
 ## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
 
-There is a high possibility that you have ACF and ACE at the same time. These addons are no compatible
+There is a high possibility that you have installed ACF and ACE at the same time. Those addons are not compatible.
 
 **Solutions:** Uninstall ACF or any other version of it, leave ACE alone and restart your game. If errors persist, consider to contact me.
 
-## Issue #3: Im trying to get ACE using SVN and i got a error: "malformed xml no element found at line xxx"
+## Issue #3: I'm trying to get ACE using SVN and i got this error: "malformed xml no element found at line xxx"
 
 SVN tortoise tends to fail for no reason. This could be your own PC, OS version, bad svn credentials, whatever to be honest.
 
@@ -20,9 +20,9 @@ SVN tortoise tends to fail for no reason. This could be your own PC, OS version,
 
 ## Issue #4: My engines are ERRORs
 
-Something terrible has happened with your files that were not fully downloaded. Probably a error during internet connection, damaged disk, etc.
+Something terrible has happened with your files that were not fully downloaded. Probably a error during internet connection, damaged disk, etc. 
 
-**Solutions:** Depending on the issue that is causing the errors, its mandatory to fix it before to redownload it again. Download it once you ve fixed.
+**Solutions:** Depending on the issue that is causing the errors, it's mandatory to fix it before to redownload it again. Download it once you've fixed.
 
 ## Issue #5: Some textures, like the engines and gearboxes, are RED and not as the usual ACF texture.
 
