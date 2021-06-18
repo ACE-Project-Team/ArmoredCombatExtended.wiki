@@ -1,6 +1,6 @@
 ACF always had RHA as main material for each part of a tank, meaning a limited mechanics with some rounds types, like HEAT, or making some fake composite armor just adjusting its health. ACE instead, brings you another 5 different types of material that will brings you some benefits wih it. This pag will talk about materials that ace uses.
 
-- [x] *To change the material, go to your tool called "Armor Properties" and change the slider called "Material" *
+- [x] *To change the material, go to your tool called "Armor Properties" and change the slider called "Material"*
 
 - **0 .- Rolled Homogeneus Armor (RHA):** 
 This is the default material of ACF2 on ACE, simply rolled steel made as basic armor for most of vehicles. 
