@@ -8,7 +8,7 @@ The missiles and bombs are cool weapons that you can use as alternative or compl
 
 - **Dumb:** this package is the default one, this doesnt guide so it provides no control.
 
-- **Infrared:** here we are installing a heat seeker, this makes that missile tracks the hottest target in front of it and guides the munition towards to it. Keep in mind that the hottest target will be the fastest one ATM. This guidance can be confused with flares.
+- **Infrared:** here we are installing a heat seeker, this makes that missile tracks the hottest target in front of it and guides the munition towards to it. This guidance can be confused with flares.
 
 - **Radar:** This package will search for closest radio waves in front of missile and will destroy them. This guidance can be jammed using an ECM or using flares with a specific way.
 
