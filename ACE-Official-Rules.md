@@ -1,11 +1,11 @@
-Here will be the official ACE rules with the purpose of bring a challenge and balance when using this addon. You are free to follow or not these guidelines, but its recommended since multiple servers can use this as part of their rules.
+Here will be the official ACE rules with the purpose of bring a challenge and balance when using this addon. You are free to follow or not these guidelines, but it's recommended since multiple servers can use this as part of their rules.
 
 [RULES HERE -- Not in order and still wip]
 ## For general building:
 
 > The following rules are meant for every thing that you plan to build for combat purposes.
 
-**-Don´t clip ace components**. This is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents. Exceptions are when you are building inline engines (at admin discretion).
+**-Don't clip ace components**. This is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents. Exceptions are when you are building inline engines (at admin discretion).
 
 **-Build your armor protection with props.** These are **prop_physics** and not other class ent.
 
@@ -16,11 +16,11 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 - e2 forcers (applyforce(), applytorque(), applyangforce(), etc)
 - setpos()
 
-**-Build a reasonable stuff in all cases.** Don´t make an unarmored turret tank or a plane able to turn 120° in 1 sec, things like that.
+**-Build a reasonable stuff in all cases.** Don't make an unarmored turret tank or a plane able to turn 120° in 1 sec, things like that.
 
-**-Its not allowed to use visclip on physic parts just to bypass bullets (i.e wheels or other physic prop)**
+**-It's not allowed to use visclip on physic parts just to bypass bullets (i.e wheels or other physic prop)**
 
-**-Don´t fading door your internal components.**
+**-Don't fading door your internal components.**
 
 ## For all aircrafts:
 **-You must use the pilot chair of ACE.**
@@ -47,6 +47,6 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 ## General Combat rules:
 
-**-Don´t shoot at ground vehicles that are flipped and his owner is trying to unflip it.**
+**-Don't shoot at ground vehicles that are flipped and his owner is trying to unflip it.**
 
-**-Don´t put your guns inside of other´s vehicles just to ignore their armor.**
+**-Don't put your guns inside of other´s vehicles just to ignore their armor.**
