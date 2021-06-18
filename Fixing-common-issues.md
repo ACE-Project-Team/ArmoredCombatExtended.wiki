@@ -1,4 +1,4 @@
-This Area was made in order to fix the most common issues that you could experiment with ACE.
+This area was made in order to fix the most common issues that you could experiment with ACE.
 
 ## Issue #1: ACE weapons don't deal damage at all.
 
