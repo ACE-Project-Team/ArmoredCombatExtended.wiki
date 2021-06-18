@@ -1,1 +1,0 @@
-![asd](https://imgur.com/yf4ip37)
