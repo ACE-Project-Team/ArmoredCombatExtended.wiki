@@ -2,6 +2,6 @@
 
 **If you are having issues with ACE. Probably your issue could be fixed [here](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki/Fixing-common-issues).**
 
-**If what you need is our Discord. You can join here: [join here](https://discord.gg/Y8aEYU6).**
+**If what you need is our Discord. You can [join here](https://discord.gg/Y8aEYU6).**
 
 *Keep in mind this is on WIP, meaning more content or changes are expected to stay on future.* 
