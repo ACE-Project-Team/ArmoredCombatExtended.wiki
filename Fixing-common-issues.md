@@ -26,6 +26,6 @@ Something terrible has happened with your files that were not fully downloaded. 
 
 ## Issue #5: Some textures, like the engines and gearboxes, are RED and not as the usual ACF texture.
 
-Some addons, like ACF customs, overwrite some textures from main ACE, if you are using the workshop version, it will be very common that you have this issue.
+Some addons, like ACF customs, overwrite some textures from main ACE, **if you are using the workshop version**, it will be very common that you have this issue.
 
 **Solutions:** In order to fix, we must go to ACF custom and delete the folder "engines" located at GarrysMod/garrysmod/addons/acf-custom/materials/models/engines . If you don't have ACF custom at the moment that you are experimenting this issue, you'll need to find the addon and then, remove the indicated folder.
