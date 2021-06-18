@@ -6,7 +6,7 @@ The missiles and bombs are cool weapons that you can use as alternative or compl
 
 **The list is as following:**
 
-- **Dumb:** this package is the default one, this doesnt guide so it provides no control.
+- **Dumb:** this package is the default one, this doesn't guide so it provides no control.
 
 - **Infrared:** here we are installing a heat seeker, this makes that missile tracks the hottest target in front of it and guides the munition towards to it. This guidance can be confused with flares.
 
