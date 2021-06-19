@@ -4,7 +4,7 @@ This section was made in order to help to fix the most common issues that you co
 
 This occurs when ACE doesn't detect a CPPI and the Damage Permission is ON. ACE needs it so damage can be dealt correctly.
 
-**Solutions:** Install any CPPI compliant addon, like NADMOD: https://steamcommunity.com/sharedfiles/filedetails/?id=159298542 . Then, restart your game.
+**Solutions:** Install any CPPI compliant addon, **like [NADMOD](https://steamcommunity.com/sharedfiles/filedetails/?id=159298542)**. Then, restart your game.
 
 ## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
 
