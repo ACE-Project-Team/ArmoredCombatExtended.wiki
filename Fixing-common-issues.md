@@ -16,16 +16,22 @@ There is a high possibility that you have installed ACF and ACE at the same time
 
 SVN tortoise tends to fail for no reason. This could be your own PC, OS version, bad svn credentials, whatever to be honest.
 
-**Solutions:** Use other method, like using GIT. This one is proven not to fail very often like svn.
+**Solutions:** Use other method, like using GIT. This one is proven not to fail very often like svn, or **try the [workshop edition](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788)!**
 
 ## Issue #4: My engines are ERRORs
 
 Something terrible has happened with your files that were not fully downloaded. Probably a error during internet connection, damaged disk, etc. 
 
-**Solutions:** Depending on the issue that is causing the errors, it's mandatory to fix it before to redownload it again. Download it once you've fixed.
+**Solutions:** Depending on the issue that is causing the errors, **it's mandatory to fix it before to redownload it again**. Download it once you've fixed.
 
 ## Issue #5: Some textures, like the engines and gearboxes, are RED and not as the usual ACF texture.
 
 Some addons, like ACF customs, overwrite some textures from main ACE, **if you are using the workshop version**, it will be very common that you have this issue.
 
 **Solutions:** In order to fix, we must go to ACF custom and delete the folder "engines" located at GarrysMod/garrysmod/addons/acf-custom/materials/models/engines . If you don't have ACF custom at the moment that you are experimenting this issue, you'll need to find the addon and then, remove the indicated folder.
+
+## Issue #6: I've downloaded ACE, but i don't see anything and did as you've said.
+
+Gmod addons (specially those that are not on workshop) doesn't load into the game inmediately. You need to restart it, so you can see the new content.
+
+**Solutions:** Restart your game.
