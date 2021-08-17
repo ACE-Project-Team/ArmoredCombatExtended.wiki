@@ -1,6 +1,5 @@
 Here will be the official ACE rules with the purpose of bring a challenge and balance when using this addon. You are free to follow or not these guidelines, but it's recommended since multiple servers can use this as part of their rules.
 
-[RULES HERE -- Not in order and still wip]
 ## For general building:
 
 > The following rules are meant for every thing that you plan to build for combat purposes.
@@ -32,7 +31,7 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 **-If your vehicle is cam controlled:**
 
-- Your must have a hole (be reasonable) that connects the hull with the turret. If not, you must use a pilot chair/Pod only in the hull, with no more than 45 degress.
+- You must have a hole (be reasonable) that connects the hull with the turret. If not, you must use a pilot chair/Pod only in the hull, with no more than 45 degress.
 - If you wish to use a vanilla seat, it must reside in the turret.
 
 **-If your vehicle is NOT cam controlled:**
@@ -50,3 +49,5 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 **-Don't shoot at ground vehicles that are flipped and his owner is trying to unflip it.**
 
 **-Don't put your guns inside of other vehicles just to ignore their armor.**
+
+**-Don't use systems that provide the enemy's location. Omni-player trackers are not fun to deal with.**
