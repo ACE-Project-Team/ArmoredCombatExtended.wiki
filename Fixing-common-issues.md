@@ -8,9 +8,9 @@ This occurs when ACE doesn't detect a CPPI and the Damage Permission is ON. ACE 
 
 ## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
 
-There is a high possibility that you have installed ACF and ACE at the same time. Those addons are not compatible.
+Errors could be due to multiple reasons, the main issue is one of the main ace files were overwritten, like having non-compatible addons, using other acf versions, etc.
 
-**Solutions:** Uninstall ACF or any other version of it, leave ACE alone and restart your game. If errors persist, consider to contact me.
+**Solutions:** In order to fix, make sure you have one instance of acf at once (ace only) and restart your game. If that doesnt work, then disable all your addons (excepting wiremod & nadmod) and restart your game. After that, start a new game and check if errors are gone. If errors persist, and you are using the workshop version, unistall ace and check that .gma was deleted as well. If issues continue you should contact me.
 
 ## Issue #3: I'm trying to get ACE using SVN and i got this error: "malformed xml no element found at line xxx"
 
