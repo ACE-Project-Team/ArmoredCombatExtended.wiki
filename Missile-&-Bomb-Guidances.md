@@ -17,3 +17,7 @@ The missiles and bombs are cool weapons that you can use as alternative or compl
 - **Laser:** this method is some similar to wire, main difference is missile can be sent to distances far than 400 meters but at the time the missile seeker is "looking at" that position. 
 
 - **AntiMissile:** this package will detect launched missiles in front of seeker and will guide the munition towards to it. SAM missiles can use this method only.
+
+##Other guidance methods
+
+- **GLATGM optical computer:** (this is an entity and not a guidance package inserted into a missile) this computer is used to guide glatgm ammunition to the direction where its screen is pointed at (missiles which are fired from the cannon). Although the guidance is done by the gun by default, that can be overrided by using these devices. To override it, just put a computer close to the gun which will fire the atgm and the missile will automatically use the computer guidance.
