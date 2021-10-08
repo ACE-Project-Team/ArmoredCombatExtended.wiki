@@ -2,9 +2,23 @@ This section was made in order to help to fix the most common issues that you co
 
 ## Issue #1: ACE weapons don't deal damage at all.
 
-This occurs when ACE doesn't detect a CPPI and the Damage Permission is ON. ACE needs it so damage can be dealt correctly.
+There are 3 reasons not to have damage. As:
 
-**Solutions:** Install any CPPI compliant addon, **like [NADMOD](https://steamcommunity.com/sharedfiles/filedetails/?id=159298542)**. Then, restart your game.
+1.-ACE doesn't detect a CPPI and the Damage Permission is ON. ACE needs it so damage can be dealt correctly.
+
+2.-You have enabled sbox_godmode command on your server, which means all ace damage has been disabled too.
+
+3.-You have disabled the damage by using the "safe mode", located at utilities > ACF > set permission mode
+
+**Solutions:** 
+
+Here's the a solution for each issue described above:
+
+1.- Install any CPPI compliant addon, **like [NADMOD](https://steamcommunity.com/sharedfiles/filedetails/?id=159298542)**. Then, restart your game.
+
+2.-Open your console and type "sbox_godmode 0", excluding ""
+
+3.-go to utilities > ACF > set permission mode > change mode to "none"
 
 ## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
 
