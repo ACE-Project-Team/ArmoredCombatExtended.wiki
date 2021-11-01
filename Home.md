@@ -1,4 +1,4 @@
-## Welcome to the Armored Combat Extended wiki! Here you will find everything that you need to know about how to use this addon. 
+## Welcome to the Armored Combat Extended wiki! 
 
 ### Here some shortcuts useful for you:
 
