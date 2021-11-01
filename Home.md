@@ -1,6 +1,5 @@
 ## Welcome to the Armored Combat Extended wiki! 
-
-### Here some shortcuts useful for you:
+Here you will find useful information about how to use ACE:
 
 1. **If you are having issues with ACE. Probably your issue could be fixed [here](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki/Fixing-common-issues).**
 
