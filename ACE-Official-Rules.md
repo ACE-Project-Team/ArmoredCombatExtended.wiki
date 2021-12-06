@@ -4,7 +4,7 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 > The following rules are meant for every thing that you plan to build for combat purposes.
 
-**-Don't clip ace components**. This is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents. Exceptions are when you are building inline engines (at admin discretion).
+**-Don't clip ace components**. This is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents (this includes for gun traverse, where aiming could make the gun to clip something inside). Exceptions are when you are building inline engines (at admin discretion).
 
 **-Build your armor protection with props.** These are **prop_physics** and not other class ent.
 
