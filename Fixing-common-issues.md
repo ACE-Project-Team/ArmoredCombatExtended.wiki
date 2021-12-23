@@ -49,3 +49,9 @@ Some addons, like ACF customs, overwrite some textures from main ACE, **if you a
 Gmod addons (specially those that are not on workshop) doesn't load into the game inmediately. You need to restart it, so you can see the new content.
 
 **Solutions:** Restart your game.
+
+## Issue #7: When im trying to spawn X ACE ent, it says: "Couldnt create the entity".
+
+ACE is **not** an independant addon. It still requires **[Wiremod](https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=160250458)** and **[Nadmod](https://steamcommunity.com/sharedfiles/filedetails/?id=159298542)**, so make sure to download them alongside ACE to avoid issues.
+
+**Solutions:** Install the indicated addons and restart your game.
