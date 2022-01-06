@@ -25,44 +25,44 @@ Enable if players should be ignited by flares if they touch it. This function is
 Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher
 
 ## Legality check commands
-### acf_legalcheck
+### acf_legalcheck (0-1)
 Enables or disable the legality check on the server. This have inmediate effect so no restart is required
-### acf_legal_ignore_model
+### acf_legal_ignore_model (0-1)
 Enabling this, legality check will skip model check, allowing ace ents to have any model if possible.
-### acf_legal_ignore_solid
+### acf_legal_ignore_solid (0-1)
 Enabling this, legality check will skip the solid state of the prop, allowing non-solid ace ents on the field.
-### acf_legal_ignore_mass
+### acf_legal_ignore_mass (0-1)
 Enabling this, legality check will skip the mass check, allowing ace ents to have lower masses than they should have.
-### acf_legal_ignore_material
+### acf_legal_ignore_material (0-1)
 Enabling this, legality check will skip the material composition of the ace ent, allowing to use other materials in it.
-### acf_legal_ignore_inertia
+### acf_legal_ignore_inertia (0-1)
 Enabling this, legality check will skip inertia component of an ace ent. This will allow to have different ace ents with different scale sizes.
-### acf_legal_ignore_makesphere
+### acf_legal_ignore_makesphere (0-1)
 Enabling this, legality check will skip makespherical check over the ace ents, leading to ace ents to have it.
-### acf_legal_ignore_visclip
+### acf_legal_ignore_visclip (0-1)
 Enabling this, legality check will skip the visual clip check. This one is really irrevelant as visclips bypass never worked for ace ents.
-### acf_legal_ignore_parent
+### acf_legal_ignore_parent (0-1)
 Enabling this, legality check will ignore the gate requirement, so you can parent your ace ents directly to propbase.
 
 ## Forces
 
-### acf_hepush
+### acf_hepush (0-1)
 Allows/disallows that HE can push contraptions. Disabling it will avoid contraptions being moved by explosions.
-### acf_recoilpush
+### acf_recoilpush (0-1)
 Allows/disallows if recoil should move the contraption if firing.
 
 ## Debris
 
-### acf_debris_lifetime
+### acf_debris_lifetime (0-infinite)
 Defines the amount of time (in secs) that debris will stand before of being deleted. Leaving this 0 means forever
-### acf_debris_children
+### acf_debris_children (0.0-1.0)
 Defines the probability of debris being created from the contraption once its gate was destroyed. For better performance, leave this 0
 
 ## Spalling
 
-### acf_spalling
+### acf_spalling (0-1)
 Enables additional spalling of being created by penetrations. HESH doesnt count here.
-### acf_spalling_multipler
+### acf_spalling_multipler (1-5)
 Adjust the amount of spalling being created by penetrations. HESH doesnt count here.
 
 ## Misc
@@ -78,5 +78,8 @@ Allows/disallows that ace guns can fire. If you dont want a combat centered envi
 
 ## ClientSide
 
-### ACFM_MissileLights
+### ACFM_MissileLights (0-1)
 Enable/disables the lighting rendering for missile motors. This can be nice to see but will drop framerates.
+
+### acf_cl_particlemul (1-5)
+Adjusts the amount of particles to be created by ACE. Leave this for better performance
