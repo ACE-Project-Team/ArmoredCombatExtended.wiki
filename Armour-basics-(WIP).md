@@ -12,6 +12,7 @@ Increasing this value will improve prop's health, allowing to resist more damage
 ### Material
 Defines which will be the material property for this prop, which can offer a different KE/Chem protection performance than default one (RHA). 
 
+## Armor bias
 Any of these values will adjust the weight of your prop, so just keep in mind this bias:
 
 -More thickness you put, more weight you will have
