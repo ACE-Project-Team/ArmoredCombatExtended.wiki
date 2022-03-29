@@ -21,6 +21,8 @@ Any of these values will adjust the weight of your prop, so just keep in mind th
 
 -more volume your prop has, more mass will be required per armor thickness, 50 ton in a big block will have less armor than 50 ton in a little box, however, big props will have more hp than small ones.
 
+### applying armor
+
 Now you know these simple tips, you are ready to armor props. So you simply set your desired values explained above and:
 
 -left click to armor the prop which you are pointing at. Any armor data from chosen prop will be overrided by your new settings.
