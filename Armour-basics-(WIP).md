@@ -10,16 +10,19 @@ This value defines the thickness of your armor, measured in mm. Increasing this 
 Increasing this value will improve prop's health, allowing to resist more damage
 
 ### Material
-Defines which will be the material property for this prop, which can offer a different KE/Chem protection performance than default one (RHA). 
+Defines which will be the material property for this prop, which can offer a different KE/Chem protection performance than default one (RHA).
 
 ## Armor bias
 Any of these values will adjust the weight of your prop, so just keep in mind this bias:
 
--More thickness you put, more weight you will have
+-More thickness you put, heavier your prop will be.
 
 -More Ductility you put, same as thickness. Now note that putting duct < 0 will make the prop brittle, with more chances to break but less weight
 
--more volume your prop has, less armor will have but more health instead
+-more volume your prop has, more mass will be required per armor thickness, 50 ton in a big block will have less armor than 50 ton in a little box, however, big props will have more hp than small ones.
 
--less volume your prop has, more armor will have but less health instead
+Now you know these simple tips, you can easily armor your props and protect yourself.
+
+
+
 
