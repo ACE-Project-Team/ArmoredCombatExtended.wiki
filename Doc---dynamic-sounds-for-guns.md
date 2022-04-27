@@ -2,8 +2,7 @@ Since git 460, ACE features dynamic sounds, which allows to play different sound
 
 Although this looks hard, it isnt. Here i will explain you how you can create one.
 
-### Requirements before you start
-(Mandatory)
+### Requirements before you start (Mandatory)
 
 1.- basic lua knownegde
 2.- The sounds you are going to use. You require as minimun:
