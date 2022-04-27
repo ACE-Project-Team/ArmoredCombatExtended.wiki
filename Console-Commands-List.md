@@ -10,6 +10,8 @@ Defines the amount of guns to be spawned per player
 Defines the amount automatic guns to be spawned per player
 ### sbox_max_acf_largegun
 Defines the amount of guns above 100mm to be spawned per player
+### sbox_max_acf_rack
+Defines the amount of racks/pods to be spawned per player
 ### sbox_max_acf_smokelauncher
 Defines the amount of smoke launchers to be spawned per player
 ### sbox_max_acf_ammo
@@ -22,7 +24,7 @@ Defines the amount of any uncategorized ace ent from being spawned per player
 ### ACFM_FlaresIgnite
 Enable if players should be ignited by flares if they touch it. This function is broken so it wont happen nothing 
 ### ACFM_GhostPeriod
-Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher
+Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher. This will be deprecated soon.
 
 ## Legality check commands
 ### acf_legalcheck (0-1)
@@ -42,7 +44,7 @@ Enabling this, legality check will skip makespherical check over the ace ents, l
 ### acf_legal_ignore_visclip (0-1)
 Enabling this, legality check will skip the visual clip check. This one is really irrevelant as visclips bypass never worked for ace ents.
 ### acf_legal_ignore_parent (0-1)
-Enabling this, legality check will ignore the gate requirement, so you can parent your ace ents directly to propbase.
+Enabling this, legality check will ignore the gate requirement, so you can parent your ace ents directly to propbase. Removed since git 462 (future version)
 
 ## Forces
 
@@ -57,6 +59,8 @@ Allows/disallows if recoil should move the contraption if firing.
 Defines the amount of time (in secs) that debris will stand before of being deleted. Leaving this 0 means forever
 ### acf_debris_children (0.0-1.0)
 Defines the probability of debris being created from the contraption once its gate was destroyed. For better performance, leave this 0
+### acf_debris_clear
+Clears all the debris from the server. Available since git 462 (future version)
 
 ## Spalling
 
