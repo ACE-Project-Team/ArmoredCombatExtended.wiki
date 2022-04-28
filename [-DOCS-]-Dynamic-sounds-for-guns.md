@@ -1,18 +1,53 @@
-Since git 460, ACE features dynamic sounds, which allows to play different sound variations from one gun, achieving a more realistic (and natural) gun fire during combat, depending on the used gun and what distance is being heard.
 
-Although this looks hard, it isnt. Here i will explain you how you can create one.
+### What´s this?
+
+Since git 460, ACE features dynamic sounds, _which allows to play different sound variations from one gun, achieving a more realistic (and natural) gun fire during combat_, depending on the used gun and what distance is being heard.
+
+**Although this looks hard, it's not**. Here i will explain you how you can create one.
+
+***
 
 ### Requirements before you start (Mandatory)
-* basic lua knownegde (know how to edit tables)
+
+* basic lua knowledge ([know how to edit tables](https://wiki.facepunch.com/gmod/Beginner_Tutorial_Tables))
 * The sounds you are going to use. You require as minimun:
-* 2 sounds for close distance
-* 2 sounds for medium distance
-* 2 sounds for far distance
+1. At least 2 sounds for close distance
+2. At least 2 sounds for medium distance
+3. At least 2 sounds for far distance
+
 > Also make sure they are compatible with the [supported formats](https://gmod-games.thouvest.ovh/documents/sound_supported_formats.htm)
 
 ### Recommended tools (optional)
 
 * A code editor, like [Sublime text](https://www.sublimetext.com/3) or [Visual Studio Code](https://code.visualstudio.com/)
 * A sound editor, like [Audacity](https://www.audacityteam.org/download/)
+
+> Not using a code editor, you rely on using notepad which is not really suitable for this
+
+***
+
+### Step 1: Folder Structure - LUA
+
+* First, we are going to create a folder inside of our `addons` folder, put a name of your liking. In my case i will call it `MyCoolSoundAddon` for this guide. Then get in there
+* Once inside, create another folder inside, called `lua`
+* Inside of `lua` folder, create several folders in a way that at the end you have this: `addons/MyCoolSoundAddon/lua/acf/shared/sounds/` where `addons` is the folder where we created our addon.
+* Create an empty text file and put a name of your liking. Make sure that its name is NOT `gunfire` since thats what ACE already use and change the format to `.lua`. Ignore any extension warning and continue.
+
+> If you use the gunfire name, you will be overriding the main ace sounds, which could lead to errors if not done correctly. Simply avoid it.
+
+***
+
+### Step 2: Folder Structure - Sound files
+
+* Go back to your addon folder and create another folder called `sound`. It must be at the same location as `lua` folder
+* Now inside of sound folder, `the structure is up to you`, however, for the sake of organization and because no one likes to find between multiple folders, you can follow this simple concept:
+1. Create a folder inside of sound folder with a name of your liking.
+2. Inside of that folder, create 1 folder called `content`.
+3. Inside of `content` folder, you will `create a folder for all sound variations that one gun possess` (i.e 100 which means for something with caliber 100mm). If you have alot of variations, create `close`, `medium` and `far` folders inside to orgarnize it better.
+4. When populating the sound folder, `leave one close sound outside of content folder of each variation`, change its name to `GUN_NAME_multi` where GUN_NAME is the name of your gun sound. I will explain why later.
+
+***
+
+### Step 3: LUA file template
 
 WIP
