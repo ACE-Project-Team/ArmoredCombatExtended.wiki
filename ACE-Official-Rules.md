@@ -1,5 +1,7 @@
 Here will be the official ACE rules with the purpose of bring a challenge and balance when using this addon. You are free to follow or not these guidelines, but it's recommended since multiple servers can use this as part of their rules.
 
+***
+
 ## For general building:
 
 > The following rules are meant for every thing that you plan to build for combat purposes.
@@ -21,10 +23,14 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 **-Don't fading door your internal components.**
 
+***
+
 ## For all aircrafts:
 **-You must use the pilot chair of ACE.**
 
 **-An aircraft has not armor in the most of cases,** 50mm should be your limit.
+
+***
 
 ## For Ground vehicles:
 **-Keep a tonnage reasonable.** For the best experience, a 60 ton limit is a good deal, exceptions are applicable.
@@ -38,11 +44,17 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 - You can use any model seat since normally they require to stay in the turret.
 
+***
+
 ## For Ships & Subs:
 **-Every ship/sub should be scaled down due to map size**, if not, ask an admin.
 
+***
+
 ## For Mechs
 - Using the reasonable term into the mechs is completely acceptable. Mingy mechs are not fun to fight.
+
+***
 
 ## General Combat rules:
 
