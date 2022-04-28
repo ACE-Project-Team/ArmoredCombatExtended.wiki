@@ -1,5 +1,7 @@
 In ACE, the armour is a feature which serves as basic protection agaisnt bullets and damage in general. If you are here that means you want to properly armour your stuff. So here i will learn you how to put armor into your props
 
+***
+
 ## Before armoring... know your tool
 The tool which we will use to put armor will be the "ACE Armor Properties". This is the main tool for this topic, which you can find by pressing Q and looking at the top of the category "Construction", inside of the toolbar. There, a panel will be shown to your right side. Which we have the following:
 
@@ -12,6 +14,8 @@ Increasing this value will improve prop's health, allowing to resist more damage
 ### Material
 Defines which will be the material property for this prop, which can offer a different KE/Chem protection performance than default one (RHA).
 
+***
+
 ## Armor bias
 Any of these values will adjust the weight of your prop, so just keep in mind this bias:
 
@@ -21,7 +25,9 @@ Any of these values will adjust the weight of your prop, so just keep in mind th
 
 -more volume your prop has, more mass will be required per armor thickness, 50 ton in a big block will have less armor than 50 ton in a little box, however, big props will have more hp than small ones.
 
-### applying armor
+***
+
+### Applying armor
 
 Now you know these simple tips, you are ready to armor props. So you simply set your desired values explained above and:
 
