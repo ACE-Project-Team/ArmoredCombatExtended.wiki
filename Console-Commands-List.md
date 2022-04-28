@@ -2,6 +2,8 @@ This page will be focused on bringing to you the list with all the console comma
 
 _Disclaimer: This section may contain commands which never were tested before. To let you know, they will be tagged with a [X] next to the command._
 
+***
+
 ## Limits
 
 ### sbox_max_acf_gun
@@ -26,6 +28,8 @@ Enable if players should be ignited by flares if they touch it. This function is
 ### ACFM_GhostPeriod
 Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher. This will be deprecated soon.
 
+***
+
 ## Legality check commands
 ### acf_legalcheck (0-1)
 Enables or disable the legality check on the server. This have inmediate effect so no restart is required
@@ -46,12 +50,16 @@ Enabling this, legality check will skip the visual clip check. This one is reall
 ### acf_legal_ignore_parent (0-1)
 Enabling this, legality check will ignore the gate requirement, so you can parent your ace ents directly to propbase. Removed since git 462 (future version)
 
+***
+
 ## Forces
 
 ### acf_hepush (0-1)
 Allows/disallows that HE can push contraptions. Disabling it will avoid contraptions being moved by explosions.
 ### acf_recoilpush (0-1)
 Allows/disallows if recoil should move the contraption if firing.
+
+***
 
 ## Debris
 
@@ -62,12 +70,16 @@ Defines the probability of debris being created from the contraption once its ga
 ### acf_debris_clear
 Clears all the debris from the server. Available since git 462 (future version)
 
+***
+
 ## Spalling
 
 ### acf_spalling (0-1)
 Enables additional spalling of being created by penetrations. HESH doesnt count here.
 ### acf_spalling_multipler (1-5)
 Adjust the amount of spalling being created by penetrations. HESH doesnt count here.
+
+***
 
 ## Misc
 
@@ -79,6 +91,8 @@ Adjust the amount of armor per prop. I suggest to leave this 1 unless you know w
 Adjust the ammo capacity size. Ammo crates dont rely on liquid shell concept so this could not work really
 ### [X]acf_gunfire
 Allows/disallows that ace guns can fire. If you dont want a combat centered environment on your server, leave this 0. Never used
+
+***
 
 ## ClientSide
 
