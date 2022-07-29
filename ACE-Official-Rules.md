@@ -6,9 +6,9 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 > The following rules are meant for every thing that you plan to build for combat purposes.
 
-**- Don't clip ACF/ACE components**. This is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents (this includes for gun traverse, where aiming could make the gun to clip something inside). Exceptions are when you are building inline engines (at admin discretion).
+- **Don't clip ACF/ACE components**. This is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ace ents (this includes for gun traverse, where aiming could make the gun to clip something inside). Exceptions are when you are building inline engines (at admin discretion).
 
-**- Build your armor protection with props.** These are **prop_physics** and not other class ent.
+- **Build your armor protection with props.** These are **prop_physics** and not other class ent.
 
 - **Modifying a prop using either e2/starfall or any other ingame script is completely illegal.** This is but not limited to:
 
@@ -30,6 +30,7 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 > - no-collide between 2 props via left click.
 > - more than 100 constraints per dupe.
 > - more than 20 physical props.
+> - more than 150 props in total (including physical ones).
 > - wire/sf holograms as decoration.
 
 ***
@@ -44,16 +45,11 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 ***
 
 ## For Ground vehicles:
-**- Keep a tonnage reasonable.** For the best experience, a 60 ton limit is a good deal, exceptions are applicable.
-
-**- If your vehicle is cam controlled:**
+- **Keep a tonnage reasonable.** For the best experience, a 60 ton limit is a good deal, exceptions are applicable.
 
 - You must have a hole (be reasonable) that connects the hull with the turret. If not, you must use a pilot chair/Pod only in the hull, with no more than 45 degress.
+
 - If you wish to use a vanilla seat, it must reside in the turret.
-
-**- If your vehicle is NOT cam controlled:**
-
-- You can use any model seat since normally they require to stay in the turret.
 
 ***
 
