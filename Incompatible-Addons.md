@@ -6,5 +6,7 @@
 | ACF-3  | *Conflicts with everything*  |
 | Friction Tool  | *Breaks some overlays*  |
 | MD4A V0.097 | *Can break sound system and some rounds* |
+| ACF Supreme | *Conflicts with everything* |
+| ACF Sound Extension Project | *May cause some sound issues* |
 
 **Do you know any other addon that can affect ACE?** Let me know on issues or our discord
