@@ -91,6 +91,8 @@ Adjust the amount of armor per prop. I suggest to leave this 1 unless you know w
 Adjust the ammo capacity size. Ammo crates dont rely on liquid shell concept so this could not work really
 ### [X]acf_gunfire
 Allows/disallows that ace guns can fire. If you dont want a combat centered environment on your server, leave this 0. Never used
+### acf_enable_dp
+Enables or disables the damage protection system. You must have some CPPI compliant addon to work. Available in the future version only (git 472).
 
 ***
 
