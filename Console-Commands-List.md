@@ -26,7 +26,7 @@ Defines the amount of any uncategorized ace ent from being spawned per player
 ### ACFM_FlaresIgnite
 Enable if players should be ignited by flares if they touch it. This function is broken so it wont happen nothing 
 ### ACFM_GhostPeriod
-Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher. This will be deprecated soon.
+Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher. This will be deprecated soon. Note this function will be deprecated for the next update.
 
 ***
 
