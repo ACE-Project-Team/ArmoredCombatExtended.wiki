@@ -24,9 +24,9 @@ Defines the amount of any uncategorized ace ent from being spawned per player
 ### [X]acf_meshvalue
 ### [X]sbox_acf_restrictinfo
 ### ACFM_FlaresIgnite
-Enable if players should be ignited by flares if they touch it. This function is broken so it wont happen nothing 
+Enable if players should be ignited by flares if they touch it. This function is broken and no longer needed. Flares must do
 ### ACFM_GhostPeriod
-Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher. Note this function will be deprecated & removed in the next update.
+Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher. Removed since git 473 and now each missile has its own ghost time.
 
 ***
 
@@ -48,7 +48,7 @@ Enabling this, legality check will skip makespherical check over the ace ents, l
 ### acf_legal_ignore_visclip (0-1)
 Enabling this, legality check will skip the visual clip check. This one is really irrevelant as visclips bypass never worked for ace ents.
 ### acf_legal_ignore_parent (0-1)
-Enabling this, legality check will ignore the gate requirement, so you can parent your ace ents directly to propbase. Removed since git 462 (future version)
+Enabling this, legality check will ignore the gate requirement, so you can parent your ace ents directly to propbase. Removed since git 462
 
 ***
 
@@ -92,7 +92,7 @@ Adjust the ammo capacity size. Ammo crates dont rely on liquid shell concept so 
 ### [X]acf_gunfire
 Allows/disallows that ace guns can fire. If you dont want a combat centered environment on your server, leave this 0. Never used
 ### acf_enable_dp
-Enables or disables the damage protection system. You must have some CPPI compliant addon to work. Available in the future version only (git 472).
+Enables or disables the damage protection system. You must have some CPPI compliant addon to work.
 
 ***
 
@@ -102,4 +102,4 @@ Enables or disables the damage protection system. You must have some CPPI compli
 Enable/disables the lighting rendering for missile motors. This can be nice to see but will drop framerates.
 
 ### acf_cl_particlemul (1-5)
-Adjusts the amount of particles to be created by ACE. Leave this for better performance
+Adjusts the amount of particles to be created by ACE. Leave this to 1 for better performance
