@@ -12,5 +12,8 @@ The fuze here has a proximity detonator. It will trigger the explosion when the 
 ## Timed
 As the name suggests, this fuze will detonate when the specified amount of time to detonate is reached. The Timer is started once missile was fired.
 
+## Cluster
+This fuze will split the initial charge into multiple bomblets once it reaches a desired distance from a surface. With HE, its Used to damage and destroy infantry or light vehicles.
+
 ## Plunging
 This fuze will rotate the detonation direction 90° to the bottom part of the missile (ground). Dedicated specially for missiles with capacity to attack from above. Note this fuze is experimental and further changes are expected to have.
