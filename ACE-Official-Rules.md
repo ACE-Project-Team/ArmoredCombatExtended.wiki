@@ -35,6 +35,8 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 
 - **Respects crew orientation.** Doing a yenga can be funny, but don't put seats upside down.
 
+- **Keep your view pos close to your vehicle.** Your camPos must be attached to your vehicle and nothing else. Be reasonable.
+
 ***
 
 ## For all aircrafts:
@@ -70,8 +72,6 @@ Here will be the official ACE rules with the purpose of bring a challenge and ba
 ***
 
 ## General Combat rules:
-
-**- 
 
 **- Don't shoot at ground vehicles that are flipped and his owner is trying to unflip it.**
 
