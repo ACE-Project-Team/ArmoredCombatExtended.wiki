@@ -50,4 +50,39 @@ Since git 460, ACE features dynamic sounds, _which allows to play different soun
 
 ### Step 3: LUA file template
 
-WIP
+* Once you have structured your sounds, go to your lua file which you created for your sounds and get into it.
+* Inside of said file, paste the following code there:
+```lua
+ACE_DefineGunFireSound( "sound path as id", 
+    {
+        main = {
+            Volume 	= 1, --the volume of the closest sounds
+            Pitch 	= 100, --closest sound pitch
+            Package = {
+                --here will be the mp3 to play close sounds
+            }
+        },
+        mid = { -- the same as above, but for medium sounds 
+            Volume 	= 1,
+            Pitch 	= 100,
+            Package = {
+            }
+        },
+        far = { -- the same as above, but for far sounds 
+            Volume 	= 1,
+            Pitch 	= 100,
+            Package = {
+            }
+        }
+    }
+ )
+```
+This function consists in the following parameters:
+   - The first parameter is a string that represents the `unique identifier` for the sound, this will be our `GUN_NAME_multi`, that we have created previously. Note that this sound is not played during the execution.
+   - The second parameter is a table that contains 3 sub-tables: `main`, `mid`, and `far`. Each sub-table has 3 key-value pairs representing `Volume`, `Pitch` and `Package`. Where:
+   - `main` table represents the closest sound, `mid` represents the medium sound and `far` represents the farthest sound from the listener.
+   - `Volume` is a number between 0-1, representing the volume of the sound.
+   - `Pitch` is a number between 0-255, representing the pitch of the sound.
+   - `Package` is a table that contains a list of sounds to be played.
+
+
