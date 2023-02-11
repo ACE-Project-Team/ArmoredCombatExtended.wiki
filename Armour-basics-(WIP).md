@@ -12,7 +12,7 @@ This value defines the thickness of your armor, measured in mm. Increasing this 
 Increasing this value will improve prop's health, allowing to resist more damage
 
 ### Material
-Defines which will be the material property for this prop, which can offer a different KE/Chem protection performance than default one (RHA).
+Defines which will be the material property for this prop, which can offer a different KE/Chem protection performance than default one (RHA). For a detailed list of materials can be found on **[Material List](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki/Material-types)** section.
 
 ***
 
