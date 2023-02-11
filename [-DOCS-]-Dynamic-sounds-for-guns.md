@@ -83,6 +83,6 @@ This function consists in the following parameters:
    - `main` table represents the closest sound, `mid` represents the medium sound and `far` represents the farthest sound from the listener.
    - `Volume` is a number between 0-1, representing the volume of the sound.
    - `Pitch` is a number between 0-255, representing the pitch of the sound.
-   - `Package` is a table that contains a list of sounds to be played.
+   - `Package` is a table that contains a list of sounds to be played. Note that sounds in this table are played in a sequential order, from the first sound until the last one.
 
 
