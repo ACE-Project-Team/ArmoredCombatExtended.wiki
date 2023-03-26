@@ -21,4 +21,4 @@ This type of material will make props explode on impact, destroying/reducing alm
 A low-cost and lighter version of RHA, meant as rha replacement for those low ton vehicles as afv, ifv, etc. its extremly vulnerable vs both kinetic and shaped rounds so use it for saving weight only.
 
 - **- Textolite:** 
-As known as fiberglass, this chemical material is good vs shaped rounds and its very durable to constant shots, even if its penetrated. But dont expect effectiveness vs kinetc rounds. 
+As known as fiberglass, this chemical material is good vs shaped rounds and its very durable to constant shots, even if its penetrated. But dont expect effectiveness vs kinetc rounds.
