@@ -1,6 +1,8 @@
 This page will be focused on bringing to you the list with all the console commands which ACE provides you. Note you normally dont require know this, as you can access to these commands by using the serverside/clientside panel built in menu, but nothing to have it here if still wants see them.
 
-_Disclaimer: This section may contain commands which never were tested before. To let you know, they will be tagged with a [X] next to the command._
+_Disclaimer: This section may contain commands which never were tested before. To let you know, they will be tagged with a [X] next to the command._ 
+
+_Additional Note: Some commands could have a name change in future updates. This will be marked by [/] as well._
 
 ***
 
@@ -26,7 +28,7 @@ Defines the amount of any uncategorized ace ent from being spawned per player
 ### ACFM_FlaresIgnite
 Enable if players should be ignited by flares if they touch it. This function is broken and no longer needed. Flares must do
 ### ACFM_GhostPeriod
-Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher. Removed since git 473 and now each missile has its own ghost time.
+Defines the amount of time (in secs) of ghosting for missiles once they were fired. This is used to prevent of missiles from detonating with the launcher. Removed since git 473, now each missile has its own ghost time.
 
 ***
 
@@ -91,15 +93,20 @@ Adjust the amount of armor per prop. I suggest to leave this 1 unless you know w
 Adjust the ammo capacity size. Ammo crates dont rely on liquid shell concept so this could not work really
 ### [X]acf_gunfire
 Allows/disallows that ace guns can fire. If you dont want a combat centered environment on your server, leave this 0. Never used
-### acf_enable_dp
-Enables or disables the damage protection system. You must have some CPPI compliant addon to work.
+
+***
+
+## Prop Protection
+
+### acf_enable_dp (0-1)
+Enables/disables the ACE Damage Protection on the server.
 
 ***
 
 ## ClientSide
 
-### ACFM_MissileLights (0-1)
-Enable/disables the lighting rendering for missile motors. This can be nice to see but will drop framerates.
+### [/]ACFM_MissileLights (0-1)
+Enable/disables clientside lightning to ACE environment (like gunfire, explosions), but may impact performance!
 
 ### acf_cl_particlemul (1-5)
 Adjusts the amount of particles to be created by ACE. Leave this to 1 for better performance
