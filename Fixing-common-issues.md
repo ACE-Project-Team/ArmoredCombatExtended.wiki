@@ -18,7 +18,7 @@ Here's the a solution for each issue described above:
 
 ## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
 
-Errors could be due to multiple reasons, the main issue is one of the main ace files were overwritten, like having non-compatible addons, using other acf versions, etc.
+Errors could be due to multiple reasons, the main issue is one of the main ace files were overwritten, mainly caused by [conflicts with other addons](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki/Incompatible-Addons) like other ACF versions.
 
 **Solutions:** In order to fix, make sure you have one instance of acf at once (ace only) and restart your game. If that doesnt work, then disable all your addons (excepting wiremod & nadmod) and restart your game. After that, start a new game and check if errors are gone. If errors persist, and you are using the workshop version, unistall ace and check that .gma was deleted as well, after that reinstall it and do the same as 2nd method. If issues continue you should contact me.
 
