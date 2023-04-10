@@ -1,5 +1,5 @@
 
-### What´s this?
+### What's this?
 
 Since git 460, ACE features dynamic sounds, _which allows to play different sound variations from one gun, achieving a more realistic (and natural) gun fire during combat_, depending on the used gun and what distance is being heard.
 
