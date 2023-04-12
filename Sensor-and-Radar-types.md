@@ -1,4 +1,4 @@
-## Radars types
+## Radars
 
 - **Anti-missile:** special ent meant on find all flying missiles on specific area, according if radar is directional or spherical. Data is given as array, giving positions, entities and velocities.
 
@@ -8,7 +8,4 @@
 
 - **Infrared Searcher:** This ent will search hot targets in front of itself.
 
-- **RWR sensors:** these sensors will detect if some tracking system is tracking you. Useful for locking warning systems.
-
-
-
+- **RWR sensors:** these sensors will detect if some tracking system is tracking you. Useful for locking warning systems
