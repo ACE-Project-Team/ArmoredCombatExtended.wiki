@@ -17,5 +17,10 @@ Petrol-powered engines have a higher value of maximum RPM and Horse Power than D
 
 > As a rule, they are used in average cars and some tanks of the 2nd World War
 
+**Electric:**
+* When a projectile hits, just break always
+* Weight 5.46 kg per 1 kW hour or 1.51 kg per MJ
+* ECO clear 100% usual engine consumes 792 kW or 47.6 MJ per min 
+Electric engines have huge value RPM, Consumption, light weight and low noise, good for speeding
 
 > page maked by Yuma ;)
