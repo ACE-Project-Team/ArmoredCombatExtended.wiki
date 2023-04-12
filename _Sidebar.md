@@ -21,6 +21,10 @@
 - [[Ordnance Fuze Types]]
 - [[Sensor and Radar types]]
 
+- Dynamic
+    - [[Fuel Types]]
+    - [[Engines]]
+    - [[Gearbox]]
 ---
 
 **Documentation**
