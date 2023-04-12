@@ -2,25 +2,23 @@ This section was made in order to help to fix the most common issues that you co
 
 ## Issue #1: ACE weapons don't deal damage at all.
 
-There are 3 reasons not to have damage. As:
+There are 2 primary reasons not to have damage:
 
-1.-You have enabled sbox_godmode command on your server, which means all ace damage has been disabled too.
+1. You have enabled sbox_godmode command on your server, which means all ace damage has been disabled too.
 
-2.-You have disabled the damage by using the "safe mode", located at utilities > ACF > set permission mode
+2. You have disabled the damage by using the `"safe mode"`, located at utilities > ACF > set permission mode
 
-**Solutions:** 
+**Solutions:**
 
-Here's the a solution for each issue described above:
+1. Open your console and type `sbox_godmode 0`
 
-1.-Open your console and type "sbox_godmode 0", excluding ""
-
-2.-go to utilities > ACE > set permission mode > change mode to "none"
+2. Go to utilities > ACE > set permission mode > change mode to `none`
 
 ## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
 
-Errors could be due to multiple reasons, the main issue is one of the main ace files were overwritten, mainly caused by [conflicts with other addons](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki/Incompatible-Addons) like other ACF versions.
+Errors could be due to multiple reasons, the main issue is one of the main ACE files were overwritten, mainly caused by [conflicts with other addons](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki/Incompatible-Addons) like other ACF versions.
 
-**Solutions:** In order to fix, make sure you have one instance of acf at once (ace only) and restart your game. If that doesnt work, then disable all your addons (excepting wiremod & nadmod) and restart your game. After that, start a new game and check if errors are gone. If errors persist, and you are using the workshop version, unistall ace and check that .gma was deleted as well, after that reinstall it and do the same as 2nd method. If issues continue you should contact me.
+**Solutions:** In order to fix, make sure you have one instance of ACF at once (ACE only) and restart your game. If that doesnt work, then disable all your addons (excepting wiremod & nadmod) and restart your game. After that, start a new game and check if errors are gone. If errors persist, and you are using the workshop version, unistall ace and check that .gma was deleted as well, after that reinstall it and do the same as 2nd method. If issues continue you should contact me.
 
 ## Issue #3: I'm trying to get ACE using SVN and i got this error: "malformed xml no element found at line xxx"
 
