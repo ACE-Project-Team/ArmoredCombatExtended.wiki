@@ -25,7 +25,7 @@
 - [[Ordnance Fuze Types]]
 - [[Sensor and Radar types]]
 
-- Dynamic
+- Mobility
     - [[Fuel Types]]
     - [[Engines]]
     - [[Gearbox]]
