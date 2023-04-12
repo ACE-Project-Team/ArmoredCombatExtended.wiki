@@ -14,38 +14,42 @@ There are 2 primary reasons not to have damage:
 
 2. Go to utilities > ACE > set permission mode > change mode to `none`
 
-## Issue #2: ACE is experimenting tons of LUA errors. Everything is broken!
+## Issue #2: ACE is experiencing tons of LUA errors. Everything is broken!
 
 Errors could be due to multiple reasons, the main issue is one of the main ACE files were overwritten, mainly caused by [conflicts with other addons](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki/Incompatible-Addons) like other ACF versions.
 
-**Solutions:** In order to fix, make sure you have one instance of ACF at once (ACE only) and restart your game. If that doesnt work, then disable all your addons (excepting wiremod & nadmod) and restart your game. After that, start a new game and check if errors are gone. If errors persist, and you are using the workshop version, unistall ace and check that .gma was deleted as well, after that reinstall it and do the same as 2nd method. If issues continue you should contact me.
+**Solutions:**
+- Ensure you only have ONE instance of ACF/ACE installed
+- Disable all addons except for Wiremod and NADmod and restart your game
+    - If this fixes it, one of your addons was conflicting with ACE
+    - If this does NOT fix it, and you are using the workshop version, uninstall ACE and run `menu_cleanupgmas` in the console. Reinstall ACE and see if the issue is fixed. If not, you should contact me.
 
-## Issue #3: I'm trying to get ACE using SVN and i got this error: "malformed xml no element found at line xxx"
+## Issue #3: I'm trying to get ACE using SVN and I get this error: "malformed xml no element found at line xxx"
 
-SVN tortoise tends to fail for no reason. This could be your own PC, OS version, bad svn credentials, whatever to be honest.
+TortoiseSVN tends to fail for no reason. This could be your own PC, OS version, bad SVN credentials, whatever to be honest.
 
-**Solutions:** Use other method, like using GIT. This one is proven not to fail very often like svn, or **try the [workshop edition](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788)!**
+**Solution:** Use another method, like Git. This one is proven not to fail very often like SVN, or **try the [workshop edition](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788)!**
 
 ## Issue #4: My engines are ERRORs
 
-Something terrible has happened with your files that were not fully downloaded. Probably a error during internet connection, damaged disk, etc. 
+Something terrible has happened with your files that were not fully downloaded. Probably a error during internet connection, damaged disk, etc.
 
-**Solutions:** Depending on the issue that is causing the errors, **it's mandatory to fix it before to redownload it again**. Download it once you've fixed.
+**Solution:** Depending on the issue that is causing the errors, **it's mandatory to fix it before you redownload it again**. Download it once you've fixed.
 
 ## Issue #5: Some textures, like the engines and gearboxes, are RED and not as the usual ACF texture.
 
 Some addons, like ACF customs, overwrite some textures from main ACE, **if you are using the workshop version**, it will be very common that you have this issue.
 
-**Solutions:** In order to fix, we must go to ACF custom and delete the folder "engines" located at GarrysMod/garrysmod/addons/acf-custom/materials/models/engines . If you don't have ACF custom at the moment that you are experimenting this issue, you'll need to find the addon and then, remove the indicated folder.
+**Solution:** In order to fix, we must go to ACF custom and delete the folder "engines" located at `GarrysMod/garrysmod/addons/acf-custom/materials/models/engines`. If you don't have ACF custom at the moment that you are experimenting this issue, you'll need to find the addon and then, remove the indicated folder.
 
-## Issue #6: I've downloaded ACE, but i don't see anything and did as you've said.
+## Issue #6: I've downloaded ACE, but I don't see anything and did as you've said.
 
-Gmod addons (specially those that are not on workshop) doesn't load into the game inmediately. You need to restart it, so you can see the new content.
+GMod addons (specially those that are not on workshop) don't load into the game immediately. You need to restart it, so you can see the new content.
 
-**Solutions:** Restart your game.
+**Solution:** Restart your game.
 
-## Issue #7: When im trying to spawn X ACE ent, it says: "Couldnt create the entity".
+## Issue #7: When I'm trying to spawn X ACE ent, it says: "Couldn't create the entity".
 
-ACE is **not** an independant addon. It still requires **[Wiremod](https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=160250458)** and **[Nadmod](https://steamcommunity.com/sharedfiles/filedetails/?id=159298542)**, so make sure to download them alongside ACE to avoid issues.
+ACE is **not** an independent addon. It requires **[Wiremod](https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=160250458)** and **[Nadmod](https://steamcommunity.com/sharedfiles/filedetails/?id=159298542)**, so make sure to download them alongside ACE to avoid issues.
 
-**Solutions:** Install the indicated addons and restart your game.
+**Solution:** Install the indicated addons and restart your game.
