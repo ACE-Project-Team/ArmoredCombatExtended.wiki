@@ -18,7 +18,7 @@
 * [[Material Types]]
 * [[Missile and Bomb Guidance]]
 * [[Ordnance Fuze Types]]
-* [[Sensors and Radars types]]
+* [[Sensor and Radar types]]
 
 ---
 
