@@ -1,16 +1,16 @@
-Here will be the official ACE rules with the purpose of bring a challenge and balance when using this addon. You are free to follow or not these guidelines, but it's recommended since multiple servers can use this as part of their rules.
+Here are the official ACE rules with the purpose of bringing a challenge and balance when using this addon. You are free to follow or ignore these guidelines, but it's recommended as some servers use this as part of their rules.
 
 ***
 
 ## For general building:
 
-> The following rules are meant for every thing that you plan to build for combat purposes.
+> The following rules are meant for everything that you plan to build for combat purposes.
 
-- **Don't clip ACF/ACE components**. This is putting an engine inside an ammo, or gun clipped with ammo or engine or all together, same for all ACE ents (this includes for gun traverse, where aiming could make the gun to clip something inside). Exceptions are when you are building inline engines (at admin discretion). Note that ERA armor will be dealt as another ACE ent, meaning you cannot clip it.
+- **Don't clip ACF/ACE components**. This is putting an engine inside an ammo box, or gun clipped with ammo or engine or all together, same for all ACE ents (this includes for gun traverse, where aiming could make the gun to clip something inside). Exceptions are when you are building inline engines (at admin discretion). Note that ERA armor will be dealt as another ACE ent, meaning you cannot clip it.
 
 - **Build your armor protection with props.** These are `prop_physics` and `primitive_shape` and not any other class of entity.
 
-- **Modifying a prop using either E2/Starfall or any other ingame script is completely illegal.** This is but not limited to:
+- **Modifying a prop using either E2/Starfall or any other ingame script is completely illegal.** This is including, but not limited to:
     - Editing mass
     - Applying any type of force
     - Making entities non solid
