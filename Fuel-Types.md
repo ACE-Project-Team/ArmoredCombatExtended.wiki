@@ -18,4 +18,4 @@ Petrol-powered engines have a higher value of maximum RPM and Horse Power than D
 > As a rule, they are used in average cars and some tanks of the 2nd World War
 
 
-> page maked by Yuma ;)
+> page maked by AWM Yuma ;)
