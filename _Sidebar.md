@@ -14,7 +14,7 @@
 **Guides and Tutorials**
 
 - Armor
-    - [[Armour Basics (WIP)]]
+    - [[Armor Basics (WIP)]]
     - [[Material Types]]
 - [[Crew Seats]]
 - [[Missile and Bomb Guidance]]
