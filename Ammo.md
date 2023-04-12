@@ -12,3 +12,7 @@ Some shells need special sizes of ammo box
 That's easy, High Explosive (HE) explode, Armor Piercing (AP) pen armor, Tracer means the projectile making a trail behind
 
 _Some AP can explode, many HE can penetrate_
+
+Fin Stab shells only for SmoothBore cannon
+
+>by Yuma ;3
