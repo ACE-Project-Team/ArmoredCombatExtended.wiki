@@ -1,37 +1,53 @@
-**AP**
+# [AP] - Armor Piercing
 
-AP-Armor Piecing, standart shell
+The armor piercing shell is a solid metal body which uses kinetic force to punch through armor.  
+This shell type does the most amount of damage out of all the AP-shells.
 
-Modifications
-1. **BC- ballistic cap, less airdrag, better pen on long ranges
-2. **C-capped, soft metal cap on nose, better pen angled armor
-3. **CBC-capped ballistic cap, mix of 2 upper mod
 
-**APDS**
+# [APBC] - Armor Piercing Ballistic Capped
 
-APDS-Armor Piercing Discarding Sabot, less damage, better pen, losing energy on long range
+This armor piercing shell is similar to the normal AP shell.  
+The only difference is that it has a ballistic cap on the nose of the shell.  
+This ballistic cap acts as a aerodynamic cap, which improves long-range ballistics.
 
-**APFSDS**
+# [APC] - Armor Piercing Capped
 
-APFSDS-Armor Piercing Fin Stabilized Discarding Sabot, most fast and most armor piercing shell in game
+This armor piercing shell type has a hard cap on the nose of the shell.  
+This cap allows the shell to grip armor at high impact angles thus making it more effective against sloped armor than regular AP shells.
 
-This shell using every Main Battle Tank, realistic pen is 470-670 mm (762mm for Svinetz2 and 821mm М829А3)
+# [APCBC] - Armor Piercing Capped Ballistic Capped
 
-**APHE**
+This armor piercing shell has best of both worlds.  
+Not only does it have better aerodynamics, it is also more effective at penetrating sloped armor.
 
-APHE-Armor Piercing High Explosive, most dangerous and deadly, pen armor and exploding inside
+# [APDS] - Armor Piercing Discarding Sabot
 
-mod:
+This projectile consists of a sub-caliber shell fitted with a sabot.  
+The combination of the lighter sub-caliber fired from a higher caliber makes the shell reach higher velocities.  
+This makes the shell have better range and armor penetration capabilities.
 
-APHE+CBC
+# [APFSDS] - Armor Piercing Fin-Stabilized Discarding Sabot
 
-**HP**
+This projectile is a further development of the APDS shell type.  
+It's also called a "dart-" or "arrow-projectile".  
+APFSDS has even more penetration and range due to the increased length of the projectile and the added fins on the back.
 
-HP-Hollow Point, works vs infantry, light armored transport, penetrate and open inside making huge damage
+# [APHE] - Armor Piercing High Explosive
 
-**APCR/HVAP**
+This armor piercing shell types has an explosive filler inside the shell making it deadly after penetrating armor.  
 
-APCR/HVAP-Armor Piercing Composite Rigid/High Velocity Armor Piercing, WW2 subcaliber, big airdrag and worst vs angled armor
+# [APHECBC] - Armor Piercing High Explosive Ballistic Capped
 
+This armor piercing projectile is the same as APHE, except it has better aerodynamics and performance against sloped armor.
+
+# [HP] - Hollow Point
+
+This projectile is the most effective against infrantry or lightly armored vehicles.  
+This projectile has a hollow point dealing massive damage on impact.
+
+# [APCR/HVAP] - Armor Piercing Composite Rigid / High Velocity Armor Piercing
+
+This projectile has a core of a high density metal surrounded by a lighter material.
+Its ineffective against high impact angles, but very effective against flat surfaces.
 
 
