@@ -16,7 +16,7 @@
 - Armor
     - [[Armor Basics (WIP)]]
     - [[Material Types]]
-- Ammo
+- [[Ammo]]
     - [[Armor Piercing]]
     - [[High Explosive]]
     - [[Special]]
