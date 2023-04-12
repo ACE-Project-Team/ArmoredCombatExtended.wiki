@@ -5,6 +5,8 @@ More size, more capacity!
 
 Some shells need special sizes of ammo box
 
+"Use Legacy mod" means u using standart boxes, in stock u using custom size boxes
+
 **2. Types**
 
 That's easy, High Explosive (HE) explode, Armor Piercing (AP) pen armor, Tracer means the projectile making a trail behind
