@@ -16,3 +16,6 @@ Diesel-powered engines have a higher value of Torque and can work on lower value
 Petrol-powered engines have a higher value of maximum RPM and Horse Power than Diesel, thats giving bigger max speed and acceleration
 
 > As a rule, they are used in average cars and some tanks of the 2nd World War
+
+
+> page maked by Yuma ;)
