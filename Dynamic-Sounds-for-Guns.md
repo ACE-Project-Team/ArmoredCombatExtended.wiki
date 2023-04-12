@@ -46,6 +46,8 @@ Since git 460, ACE features dynamic sounds, _which allows to play different soun
 3. Inside of `content` folder, you will `create a folder for all sound variations that one gun possess` (i.e 100 which means for something with caliber 100mm). If you have alot of variations, create `close`, `medium` and `far` folders inside to orgarnize it better.
 4. When populating the sound folder, `leave one close sound outside of content folder of each variation`, change its name to `GUN_NAME_multi` where GUN_NAME is the name of your gun sound. I will explain why later.
 
+For this tutorial. I will use the following sounds and the proper structure explained above.  [Needs sample extructure linked here.]
+
 ***
 
 ### Step 3: LUA file template
@@ -78,11 +80,14 @@ ACE_DefineGunFireSound( "sound path as id",
  )
 ```
 This function consists in the following parameters:
-   - The first parameter is a string that represents the `unique identifier` for the sound, this will be our `GUN_NAME_multi`, that we have created previously. Note that this sound is not played during the execution.
+   - The first parameter is a string that represents the `unique identifier` for the sound, this will be our `GUN_NAME_multi`, that we have created previously. Note that this sound __is not played__ during the execution.
    - The second parameter is a table that contains 3 sub-tables: `main`, `mid`, and `far`. Each sub-table has 3 key-value pairs representing `Volume`, `Pitch` and `Package`. Where:
    - `main` table represents the closest sound, `mid` represents the medium sound and `far` represents the farthest sound from the listener.
    - `Volume` is a number between 0-1, representing the volume of the sound.
    - `Pitch` is a number between 0-255, representing the pitch of the sound.
    - `Package` is a table that contains a list of sounds to be played. Note that sounds in this table are played in a sequential order, from the first sound until the last one.
 
+So, if we apply our data here. The function would look like:
+[IMAGE NEEDED]
 
+> Be advised to always use a sound editor to amplify the sound, as the Volume parameter will NOT help you on that.
