@@ -19,6 +19,7 @@ ACF_DefineEngine( "6.9-V8", {
 	sound = "acf_engines/b6_petrolsmall.wav",
 	category = "V8",
 	fuel = "Petrol",
+	requiresfuel = false,
 	enginetype = "GenericPetrol",
 	weight = 100,
 	torque = 200,
@@ -31,7 +32,8 @@ Let's go through it line by line
 - In `ACF_DefineEngine`, first we define the ID, which is generally the cylinder size and the engine type. In this case, `6.9-V8`
 - name, desc, model, and sound are self-explanatory
 - Category is what section it should appear in in the ACE menu
-- Fuel type can be either `Petrol`, `Diesel` and `Electric`
+- Fuel type can be either `Petrol`, `Diesel`, `Electric`, or `Multifuel`
+- If `requiresfuel` is true, the engine must be connected to a fuel tank to run
 - Engine type can be either `GenericPetrol`, `GenericDiesel`, `Turbine`, `Wankel`, `Radial`, or `Electric`
 - Weight is in kilograms, torque is in newton-meters
 - Flywheel mass unit is unknown, reference other ACE engine files for comparison. This affects the resistance to rotation of the engine - a heavier flywheel will take longer to spin up, a lighter flywheel will accelerate up to high RPM faster
