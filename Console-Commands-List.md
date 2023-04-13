@@ -1,6 +1,6 @@
 This page will be focused on bringing to you the list with all the console commands which ACE provides you. Note you normally dont require know this, as you can access to these commands by using the serverside/clientside panel built in menu, but nothing to have it here if still wants see them.
 
-_Disclaimer: This section may contain commands which never were tested before. To let you know, they will be tagged with a [X] next to the command._ 
+_Disclaimer: This section may contain commands which were never tested before. To let you know, they will be tagged with a [X] next to the command._ 
 
 _Additional Note: Some commands could have a name change in future updates. This will be marked by [/] as well._
 
