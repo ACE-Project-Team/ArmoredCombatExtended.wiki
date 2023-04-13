@@ -21,6 +21,7 @@ ACF_DefineEngine( "6.9-V8", {
 	fuel = "Petrol",
 	requiresfuel = false,
 	enginetype = "GenericPetrol",
+	--torquecurve = {0.3, 0.55, 0.7, 0.85, 1, 0.9, 0.7},
 	weight = 100,
 	torque = 200,
 	flywheelmass = 0.1,
@@ -35,6 +36,7 @@ Let's go through it line by line
 - Fuel type can be either `Petrol`, `Diesel`, `Electric`, or `Multifuel`
 - If `requiresfuel` is true, the engine must be connected to a fuel tank to run
 - Engine type can be either `GenericPetrol`, `GenericDiesel`, `Turbine`, `Wankel`, `Radial`, or `Electric`
+- Torque curve is optional (can be uncommented), it defines the region where the engine produces the most torque. If it is commented or not defined, it will use a generic torque curve for the selected engine type. [You can use this Starfall chip to preview what your torque curve will look like](https://gist.github.com/CheezusChrust/7ccce5f5196d3adc95ab9573009f735a).
 - Weight is in kilograms, torque is in newton-meters
 - Flywheel mass unit is unknown, reference other ACE engine files for comparison. This affects the resistance to rotation of the engine - a heavier flywheel will take longer to spin up, a lighter flywheel will accelerate up to high RPM faster
 - IdleRPM and LimitRPM (aka redline) are self-explanatory
