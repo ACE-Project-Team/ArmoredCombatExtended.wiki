@@ -7,7 +7,7 @@
 ## Part 1: Creating your folder structure
 - In your Garry's Mod addons folder, create a folder with the name of your addon
 - Within this folder, create the following folder structure: `lua/acf/shared/engines/` - all lua files relating to your engines will go in here
-- In the folder created above, create a new `.lua` file with the name of your engine type, such as `custom-v8.lua`. Keep in mind, it can NOT share the same name as one of the existing ACE engine files, which you can find in `ACE/lua/acf/shared/engines/`
+- In the folder created above, create a new `.lua` file with the name of your engine type, such as `custom-v8.lua`. Keep in mind, it can NOT share the same name as any of the existing ACE engine files, which you can find in `ACE/lua/acf/shared/engines/`
 
 ## Part 2: The engine definition
 Here is an example of an engine definition, this is what would go in the file created above
@@ -37,7 +37,7 @@ Let's go through it line by line
 - Flywheel mass unit is unknown, reference other ACE engine files for comparison. This affects the resistance to rotation of the engine - a heavier flywheel will take longer to spin up, a lighter flywheel will accelerate up to high RPM faster
 - IdleRPM and LimitRPM (aka redline) are self-explanatory
 
-You can have as many of the above blocks as you need, one for reach engine you're defining in the file. It is recommended to keep engine types separated by file, for example having only V8s in your `custom-v8.lua` and only V6s in `custom-v6.lua` for example.
+You can have as many of the above blocks as you need, one for reach engine you're defining in the file. It is recommended to keep engine types separated by file, for example having only V8s in your `custom-v8.lua` and only V6s in `custom-v6.lua` for example. If you are unsure if you're going to be conflicting with an existing file, you can just name it the same as your addon, like `my-cool-engine-pack.lua`.
 
 ## Part 3: Testing your custom engines
 Now that you've created your engine definition file, launch GMod and load into a singleplayer game. Open the ACE menu, go to the engines section, and open the category you've placed your engine into. You should see every engine you defined in the definition file. Spawn them and check to make sure they don't create any errors when they're turned on. If they all work, you're ready to publish your extension.
