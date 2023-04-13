@@ -42,7 +42,14 @@
 
 ---
 ## Armor
-
+- `acfPropHealth` - Returns the current health of an entity.
+- `acfPropHealthMax` - Returns the max health of an entity.
+- `acfPropArmor` - Returns the current armor of an entity.
+- `acfPropArmorMax` - Returns the max armor of an entity.
+- `acfPropDuctility` - Returns the ductility of an entity.
+- `acfEffectiveArmor` - Returns the effective armor of a given nominal armor value and angle, or from a trace hitting an entity.
+- `acfPropMaterial` - Returns the material of an entity.
+- `acfPropArmorData` - Returns a table with armor data of the prop. Keys: Curve = [N], Effectiveness = [N], HEATEffectiveness = [N], Material = [S]
 ---
 ## Engines
 - `acfMaxTorque` - Returns the maximum torque (in N/m) of an ACF engine.
