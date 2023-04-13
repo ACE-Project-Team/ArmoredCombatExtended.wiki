@@ -35,7 +35,7 @@ Let's go through it line by line
 - Category is what section it should appear in in the ACE menu
 - Fuel type can be either `Petrol`, `Diesel`, `Electric`, or `Multifuel`
 - If `requiresfuel` is true, the engine must be connected to a fuel tank to run
-- Engine type can be either `GenericPetrol`, `GenericDiesel`, `Turbine`, `Wankel`, `Radial`, or `Electric`
+- Engine type can be either `GenericPetrol`, `GenericDiesel`, `Turbine`, `Wankel`, `Radial`, `Electric`, or [your own custom type](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki/Custom-Engine-Types). If the engine type does not exist, it will error and not show up in-game.
 - Torque curve is optional (can be uncommented), it defines the region where the engine produces the most torque. If it is commented or not defined, it will use a generic torque curve for the selected engine type. [You can use this Starfall chip to preview what your torque curve will look like](https://gist.github.com/CheezusChrust/7ccce5f5196d3adc95ab9573009f735a).
 - Weight is in kilograms, torque is in newton-meters
 - Flywheel mass unit is unknown, reference other ACE engine files for comparison. This affects the resistance to rotation of the engine - a heavier flywheel will take longer to spin up, a lighter flywheel will accelerate up to high RPM faster
