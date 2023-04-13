@@ -29,6 +29,9 @@
     - [[Fuel Types]]
     - [[Engines]]
     - [[Gearbox]]
+- Custom Functions
+    - [[Expression 2]]
+    - [[Starfall]]
 ---
 
 **Documentation**
