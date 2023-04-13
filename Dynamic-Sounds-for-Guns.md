@@ -19,7 +19,7 @@ Since git 460, ACE features dynamic sounds, _which allows to play different soun
 
 ### Recommended tools (optional)
 
-* A code editor, like [Sublime text](https://www.sublimetext.com/3) or [Visual Studio Code](https://code.visualstudio.com/)
+* A code editor (IDE), like [Sublime text](https://www.sublimetext.com/3) or [Visual Studio Code](https://code.visualstudio.com/)
 * A sound editor, like [Audacity](https://www.audacityteam.org/download/)
 
 > Not using a code editor, you rely on using notepad which is not really suitable for this
