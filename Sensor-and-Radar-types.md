@@ -8,4 +8,6 @@
 
 - **Infrared Searcher:** This ent will search hot targets in front of itself.
 
-- **RWR sensors:** these sensors will detect if some tracking system is tracking you. Useful for locking warning systems
+- **RWR sensors:** these sensors will detect if some tracking system is tracking you with Tracking radar. Useful for locking warning systems
+
+Diretion RWR detects and output the RadarID and angle, Spherical RWR detect only radar activity
