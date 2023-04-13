@@ -16,7 +16,7 @@
 
 - if function has e inside of parenthesis, then it requires(takes) entity as an input
 >Example: acfActive(e:)
-- if function has e:n inside of parenthesis, then it requires(takes) entity as an input
+- if function has e:n inside of parenthesis, then it requires(takes) number from entity as an input
 >Example: acfActive(e:n)
 
 - _Some commands could have a name / functionality change in future updates. This will be marked by [/]._
