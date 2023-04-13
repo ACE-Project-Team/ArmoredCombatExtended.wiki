@@ -19,19 +19,18 @@ Defines which will be the material property for this prop, which can offer diffe
 ## Armor bias
 Any of these values will adjust the weight of your prop, so just keep in mind this bias:
 
--The thicker the armor, the heavier your prop will be.
+- The thicker the armor, the heavier your prop will be.
 
--More ductile props have the same effect. Note that putting duct < 0 will make the prop brittle, with more chances to break but less weight.
+- More ductile props have the same effect. Note that putting duct < 0 will make the prop brittle, with more chances to break but less weight.
 
--The more volume your prop has, the more mass will be required per armor thickness, 50 ton in a big block will have less armor than 50 ton in a little box, however, big props will have more hp than small ones.
+- The more volume your prop has, the more mass will be required per armor thickness, 50 ton in a big block will have less armor than 50 ton in a little box, however, big props will have more hp than small ones.
 
 ***
 
-### Applying armor
+## Applying armor
 
 Now that you know these simple tips, you are ready to armor props. So you simply set your desired values as explained above and:
 
--left click to armor the prop which you are pointing at. Any armor data from chosen prop will be overridden by your new settings.
+- left click to armor the prop which you are pointing at. Any armor data from chosen prop will be overridden by your new settings.
 
--right click to copy the prop's current armor data which you are pointing at. Any armor data you have configured in your panel will be overridden by the props armor values. Useful to get info about the protection of an already edited prop.
-
+- right click to copy the prop's current armor data which you are pointing at. Any armor data you have configured in your panel will be overridden by the props armor values. Useful to get info about the protection of an already edited prop.
