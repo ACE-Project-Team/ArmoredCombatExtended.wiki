@@ -71,7 +71,10 @@ Here are the official ACE rules with the purpose of bringing a challenge and bal
 
 ## General Combat rules:
 
-- **Don't shoot at ground vehicles that are flipped and his owner is trying to unflip it.**
+- **Don't shoot/track at your opponents** if they:
+    - had a flip and try to unflip their vehicle.
+    - spawned their stuff recently
+    - are using an aircraft and try to take off, in order to gain altitude.
 
 - **Don't put your guns inside of other vehicles just to ignore their armor.**
 
