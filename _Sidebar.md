@@ -24,7 +24,6 @@
 - [[Missile and Bomb Guidance]]
 - [[Ordnance Fuze Types]]
 - [[Sensor and Radar types]]
-
 - Mobility
     - [[Fuel Types]]
     - [[Engines]]
