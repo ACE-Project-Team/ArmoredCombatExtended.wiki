@@ -32,13 +32,16 @@ Errors could be due to multiple reasons, the main issue is one of the main ACE f
 
 TortoiseSVN tends to fail for no reason. This could be your own PC, OS version, bad SVN credentials, whatever to be honest.
 
-**Solution:** Use another method, like Git. This one is proven not to fail very often like SVN, or **try the [workshop edition](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788)!**
+**Solution:** Stop using SVN and prefer one of these methods below:
+
+- Clone this repository by either using **[Github Desktop](https://desktop.github.com/)** or **[GitKraken](https://www.gitkraken.com/)**
+- Get the addon from our **[workshop version](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788)**
 
 ---
 
 ## Issue #4: My engines are ERRORs
 
-Something terrible has happened with your files that were not fully downloaded. Probably a error during internet connection, damaged disk, etc.
+Something terrible has happened with your files that were not fully downloaded. There was probably an error due to the internet connection, damaged disk, etc. Also make sure you are getting ACE from **official sources**. [This repository](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended), [the dev branch](https://github.com/MartyX5555/ACE-Dev) and [this workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788) are those and nothing else.
 
 **Solution:** Depending on the issue that is causing the errors, **it's mandatory to fix it before you redownload it again**. Download it once you've fixed.
 
@@ -62,6 +65,6 @@ GMod addons (specially those that are not on workshop) don't load into the game 
 
 ## Issue #7: When I'm trying to spawn X ACE ent, it says: "Couldn't create the entity".
 
-ACE is **not** an independent addon. It requires **[Wiremod](https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=160250458)** and **[Nadmod](https://steamcommunity.com/sharedfiles/filedetails/?id=159298542)**, so make sure to download them alongside ACE to avoid issues.
+ACE is **not** an independent addon. It requires **[Wiremod](https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=160250458)**, so make sure to download it alongside ACE to avoid issues.
 
-**Solution:** Install the indicated addons and restart your game.
+**Solution:** Install the indicated addon and restart your game.
