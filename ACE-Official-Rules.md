@@ -23,7 +23,7 @@ Here are the official ACE rules with the purpose of bringing a challenge and bal
 
 - **Don't fading door your internal components.**
 
-- **If you are going to use many props, start using good habits for that.** Use Prop2Mesh to decorate and use the parent tool to keep props together. Avoid using:
+- **If you are going to use many props, start using good habits for that.** Use **[Prop2Mesh ](https://steamcommunity.com/sharedfiles/filedetails/?id=2458909924&searchtext=p2m)** to decorate and use the parent tool to keep props together. Avoid using:
     - Welds
     - No-collide between 2 props via left click
     - More than 100 constraints per dupe
@@ -31,7 +31,7 @@ Here are the official ACE rules with the purpose of bringing a challenge and bal
     - More than 150 props in total (including physical ones)
     - Wire/SF holograms as decoration
 
-- **Respect crew orientation.** Doing Jenga can be funny, but don't put seats upside down.
+- **Respect crew orientation.** Doing Jenga can be funny, but don't put seats upside down. See [this](https://warthunder.com/upload/image/!%202015%20NEWS/April/Sherman/shot%202015_04_08%2017_57_32.jpg) as reference
 
 - **Keep your view pos close to your vehicle.** Your camera position must be attached to your vehicle and nothing else. Be reasonable.
 
