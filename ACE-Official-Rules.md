@@ -31,7 +31,7 @@ Here are the official ACE rules with the purpose of bringing a challenge and bal
     - More than 150 props in total (including physical ones)
     - Wire/SF holograms as decoration
 
-- **Respect crew orientation.** Doing Jenga can be funny, but don't put seats upside down. See [this](https://warthunder.com/upload/image/!%202015%20NEWS/April/Sherman/shot%202015_04_08%2017_57_32.jpg) as reference
+- **Respect crew orientation.** Doing Jenga can be funny, but don't put seats upside down. See [this](https://warthunder.com/upload/image/!%202015%20NEWS/April/Sherman/shot%202015_04_08%2017_57_32.jpg) as reference.
 
 - **Keep your view pos close to your vehicle.** Your camera position must be attached to your vehicle and nothing else. Be reasonable.
 
