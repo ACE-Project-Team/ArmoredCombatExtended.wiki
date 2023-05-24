@@ -68,3 +68,11 @@ GMod addons (specially those that are not on workshop) don't load into the game 
 ACE is **not** an independent addon. It requires **[Wiremod](https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=160250458)**, so make sure to download it alongside ACE to avoid issues.
 
 **Solution:** Install the indicated addon and restart your game.
+
+---
+
+### Issue #8: The preinstalled duplicates in my folder are out of date, but the multiplayer server has the latest ACE branch
+
+Since files are loaded clientside, you need to have the latest version of ACE as well.
+
+**Solution:** Update your ACE, go to ACE Menu > settings > client > restore dupes > refresh your duplicator folder by pressing a button there > the issue is gone
