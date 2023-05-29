@@ -1,25 +1,19 @@
-**Differential**
-
+# **Differential**
 Unlimited power, can control final drive and 1 gear
 
-**Transfer**
-
+# **Transfer**
 Unlimited power, can control final drive and 2 gears
 
-**Automatic**
-
+# **Automatic**
 Can control final drive and auto 3-7 gears, need weld
 
-**Speed**
-
+# **Speed**
 Manual gearboxes, most popular can control from 4-9 gears
 
-**CVT**
+# **CVT**
+Heavy and weak, keeps engines rpm at same level
 
-Heavy and weak, keep engines rpm at same level
-
-**Clutch**
-
+# **Clutch**
 Short and light
 
 
