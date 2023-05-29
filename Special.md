@@ -7,6 +7,6 @@ This ammo type used to confusing infared missiles and infared radars
 # **[Refil]**
 This ammo type used for resupply ammo boxes
 
-# **[[Smoke](https://www.youtube.com/watch?v=BRLydnw7Q_8)]**
+# **[[Smoke][](https://youtu.be/JcBIzuuIdOA)]**
 This ammo type used to paste smoke cloud, blocking optical and infared sensors, radar makes it useless
 
