@@ -1,16 +1,12 @@
-**Flechette**
+# **[Flechette]**
+This type of ammo used special for cover larger territory per 1 shot
 
-Be shotgun, multi shot of AP shells
+# **[Flare]**
+This ammo type used to confusing infared missiles and infared radars
 
-**Flare**
+# **[Refil]**
+This ammo type used for resupply ammo boxes
 
-Deflecting infared radars and missiles
-
-**Refil**
-
-Resupply ammo boxes
-
-**[Smoke](https://www.youtube.com/watch?v=BRLydnw7Q_8)**
-
-When shell explode, making cloud to block the vision, useless vs Radio, Infared radars
+# **[[Smoke](https://www.youtube.com/watch?v=BRLydnw7Q_8)]**
+This ammo type used to paste smoke cloud, blocking optical and infared sensors, radar makes it useless
 
