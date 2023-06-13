@@ -38,7 +38,7 @@
 
 - [[Missile and Bomb Guidance]]
 - [[Ordnance Fuze Types]]
-
+<!-- non rendering comment to separate lists -->
 - [[AAM - Air to Air Missiles]]
 - [[ARTY - Artillery Rockets]]
 - [[ASM - Air to Surface Missiles]]
@@ -67,8 +67,45 @@
 
 - [[Crew Seats]]
 - [[Fuel Types]]
-- [[Engines]]
-- [[Gearbox]]
+
+  <details><summary> Engines </summary>
+
+  - [[Turbines]]
+  - [[Singles]]
+  - [[V-Twin]]
+  - [[I2]]
+  - [[Special]]
+  - [[I3]]
+  - [[Rotary]]
+  - [[B4]]
+  - [[I4]]
+  - [[V4]]
+  - [[B6]]
+  - [[Radial]]
+  - [[V6]]
+  - [[V12]]
+  - [[I6]]
+  - [[V8]]
+  - [[I5]]
+  - [[V10]]
+  - [[Electric]]
+
+  </details>
+
+  <details><summary> Gearbox </summary>
+
+  - [[Differentials]]
+  - [[Transfers]]
+  - [[Automatics]]
+  - [[4-Speeds]]
+  - [[6-Speeds]]
+  - [[8-Speeds]]
+  - [[9-Speeds]]
+  - [[CVT's]]
+  - [[Clutchs]]
+  - [[Regenerative Steering]]
+
+  </details>
 
 </details>
 
