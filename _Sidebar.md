@@ -14,6 +14,22 @@
 
 <details><summary> Guns </summary>
 
+- [[Autocannons]]
+- [[Autoloaders]]
+- [[Anti-Tank Rifles]]
+- [[Cannons]]
+- [[Flare Launchers]]
+- [[Grenade Launchers]]
+- [[Heavy Machineguns]]
+- [[Howitzers]]
+- [[Machineguns]]
+- [[Mortars]]
+- [[Rotary Autocannons]]
+- [[Semiautomatic Cannons]]
+- [[Smooth-Bore Cannons]]
+- [[Short-Barrel Cannons]]
+- [[Smoke Launchers]]
+
 </details>
 
 
@@ -66,9 +82,12 @@
 
 **Documentation**
 
-- Custom Functions
-    - [[Expression 2]]
-    - [[Starfall]]
+<details><summary> ACE Scripting </summary>
+
+- [[Expression 2]]
+- [[Starfall]]
+
+</details>
 
 - [[Dynamic Sounds for Guns]]
 - Custom Engines
