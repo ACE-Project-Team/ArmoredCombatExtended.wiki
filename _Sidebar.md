@@ -74,7 +74,7 @@
   - [[Singles]]
   - [[V-Twin]]
   - [[I2]]
-  - [[Special]]
+  - [[Special (Mobility)]]
   - [[I3]]
   - [[Rotary]]
   - [[B4]]
