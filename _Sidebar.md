@@ -16,12 +16,16 @@
 
 </details>
 
+
+
 <details><summary> Missiles (& Bombs) </summary>
 
 - [[Missile and Bomb Guidance]]
 - [[Ordnance Fuze Types]]
 
 </details>
+
+
 
 <details><summary> Ammo </summary>
 
@@ -31,13 +35,22 @@
 
 </details>
 
+
+
 <details><summary> Mobility </summary>
+
+- [[Crew Seats]]
 - [[Fuel Types]]
 - [[Engines]]
 - [[Gearbox]]
+
 </details>
 
+
+
 <details><summary> Sensors </summary>
+
+- [[Sensor and Radar types]]
 
 </details>
 
@@ -49,17 +62,13 @@
 
 </details>
 
-
-
-
-
-- [[Sensor and Radar types]]
-- Custom Functions
-    - [[Expression 2]]
-    - [[Starfall]]
 ---
 
 **Documentation**
+
+- Custom Functions
+    - [[Expression 2]]
+    - [[Starfall]]
 
 - [[Dynamic Sounds for Guns]]
 - Custom Engines
