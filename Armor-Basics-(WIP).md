@@ -48,7 +48,7 @@ Did you see how easy it was?
 
 ***
 
-## Okay, but i don't remember how much mass i've added to my vehicle? Is it possible to see that?
+## Okay, but i don't remember how much mass i've added to my vehicle. Is it possible to see that?
 
 **Yes**, you can do a quick inspection of your vehicle stats by simply `pressing R` in one part of your contraption. Your results will be shown in a text like this:
 
