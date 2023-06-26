@@ -4,7 +4,7 @@ ACF always had RHA as its armor material for each part of a tank, meaning limite
 
 ## But before proceeding... the glossary
 
-| Type | Desc |
+| Type | Description |
 | - | - |
 | Year | The year |
 | Curve | Defines how effective is increasing the armor thickness. Any value below 1 means loss |
@@ -38,7 +38,7 @@ As the name says, this light and fragile material will make any prop brittle aga
 
 ## Rubber
 
-A material very effective against shaped charge rounds, but useless against kinetic rounds
+A very effective material against shaped charge rounds, but useless against kinetic rounds
 
 | Year | Curve | Mass Multipler | KE Protection | CHEMICAL Protection |
 | - | - | - | - | - |
@@ -46,7 +46,7 @@ A material very effective against shaped charge rounds, but useless against kine
 
 ## Explosive Reactive Armor (ERA)
 
-This type of material will make props explode when hit, destroying/reducing lethal shots, being highly effective vs shaped rounds like HEAT and effective vs kinetic rounds, however, era is explosive and will damage nearby props if detonated, it can also be easily destroyed by low caliber shots.
+This type of material will make props explode when hit, destroying/reducing lethal shots, being highly effective vs shaped rounds like HEAT and effective vs kinetic rounds, however, ERA is explosive and will damage nearby props if detonated, it can also be easily destroyed by low caliber shots.
 
 | Year | Curve | Mass Multipler | KE Protection | CHEMICAL Protection |
 | - | - | - | - | - |
