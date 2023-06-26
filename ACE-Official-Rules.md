@@ -22,6 +22,7 @@ Here are the official ACE rules with the purpose of bringing a challenge and bal
 - **Don't abuse visual clip to make bullets pass through entities (e.g. wheels or other physics props)**
 
 - **Don't fading door your internal components.**
+> Fading door some props simply as a way to service the vehicle _when building_ is fine.
 
 - **If you are going to use many props, start using good habits for that.** Use **[Prop2Mesh ](https://steamcommunity.com/sharedfiles/filedetails/?id=2458909924&searchtext=p2m)** to decorate and use the parent tool to keep props together. Avoid using:
     - Welds
