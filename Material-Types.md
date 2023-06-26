@@ -54,7 +54,7 @@ This type of material will make props explode when hit, destroying/reducing leth
 
 ## Aluminium
 
-A low-cost and lighter version of RHA, meant as an rha replacement for low ton vehicles like afv, ifv, etc. its extremely vulnerable vs both kinetic and shaped rounds so use it for saving weight only.
+A low-cost and lighter version of RHA, meant as an replacement for low ton vehicles like afv, ifv, etc. its extremely vulnerable vs both kinetic and shaped rounds so use it for saving weight only.
 
 | Year | Curve | Mass Multipler | KE Protection | CHEMICAL Protection |
 | - | - | - | - | - |
