@@ -30,18 +30,20 @@ Errors could be due to multiple reasons, the main issue is one of the main ACE f
 
 ## Issue #3: I'm trying to get ACE using SVN and I get this error: "malformed xml no element found at line xxx"
 
-TortoiseSVN tends to fail for no reason. This could be your own PC, OS version, bad SVN credentials, whatever to be honest.
+TortoiseSVN is not a supported way to download ACE. Besides, the method itself is too old.
 
-**Solution:** Stop using SVN and prefer one of these methods below:
+**Solution:** Don't use tortoise SVN and prefer to clone ACE with one of the recommended methods below:
 
-- Clone this repository by either using **[Github Desktop](https://desktop.github.com/)** or **[GitKraken](https://www.gitkraken.com/)**
-- Get the addon from our **[workshop version](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788)**
+- **[Github Desktop](https://desktop.github.com/)**
+- **[GitKraken](https://www.gitkraken.com/)**
+
+Also, you can get the addon directly from our **[workshop version](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788)**
 
 ---
 
 ## Issue #4: My engines are ERRORs
 
-Something terrible has happened with your files that were not fully downloaded. There was probably an error due to the internet connection, damaged disk, etc. Also make sure you are getting ACE from **official sources**. [This repository](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended), [the dev branch](https://github.com/MartyX5555/ACE-Dev) and [this workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788) are those and nothing else.
+Something terrible has happened with your files that were not fully downloaded. There was probably an error due to the internet connection, damaged disk, faulty hardware, etc. Also make sure you are getting ACE from **official sources**. [This repository](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended), [the dev branch](https://github.com/MartyX5555/ACE-Dev) and [this workshop addon](https://steamcommunity.com/sharedfiles/filedetails/?id=2512558788) are those and nothing else.
 
 **Solution:** Depending on the issue that is causing the errors, **it's mandatory to fix it before you redownload it again**. Download it once you've fixed.
 
