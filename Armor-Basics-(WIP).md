@@ -6,7 +6,7 @@ In ACE, the armor is a feature which serves as basic protection against bullets 
 The tool which we will use to add armor will be the "ACE Armor Properties" tool. This is the main tool for armoring which you can find by pressing Q and looking at the top of the category "Construction", inside of the toolbar. There, a panel will be shown to your right side. Which will have the following:
 
 ### Thickness
-This value defines the thickness of your armor, measured in mm. Increasing this value will increase the thickness of the armor (note that doesn't happen physically) and its protection against projectiles.
+This value defines the thickness of your armor, measured in mm. Increasing this value will increase the thickness of the armor (note that doesn't do visually) and its protection against projectiles.
 
 ![image](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/assets/57878680/87504394-41ad-42fe-9f35-e4db0556ea06)
 
