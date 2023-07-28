@@ -81,7 +81,7 @@ Since files are loaded clientside, you need to have the latest version of ACE as
 
 ---
 
-### Issue #9: I cannot hear any of the sounds.
+### Issue #9: I cannot hear any of the sounds. I've downloaded ACE from the official sources.
 
 Due to a typo in one of the updates, your sound volume was possibly set to 1 when it should be 100.
 
