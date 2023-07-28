@@ -78,3 +78,11 @@ ACE is **not** an independent addon. It requires **[Wiremod](https://steamcommun
 Since files are loaded clientside, you need to have the latest version of ACE as well.
 
 **Solution:** Update your ACE, go to ACE Menu > settings > client > restore dupes > refresh your duplicator folder by pressing a button there > the issue is gone
+
+---
+
+### Issue #9: I cannot hear any of the sounds.
+
+Due to a typo in one of the updates, your sound volume was possibly set to 1 when it should be 100.
+
+**Solution:** Go to ACE Menu > settings > client > Sounds > change the 'Ambient overall sounds' slider to 100.
