@@ -73,7 +73,7 @@ The HUD includes statistics for each armor material encountered during the recur
 
 ### 8. **Stay Mode Hologram (Optional)**
 
-If Stay Mode is enabled, the HUD includes a holographic representation of the armor layers. The hologram provides a visual aid in understanding the armor structure and the effective thickness of each layer.
+If Stay Mode is enabled, the trace is going to be static. That will let you edit armor easily.
 
 ### 9. **Customization**
 
