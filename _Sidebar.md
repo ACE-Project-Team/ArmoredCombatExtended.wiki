@@ -65,7 +65,6 @@
 
 <details><summary> Mobility </summary>
 
-- [[Crew Seats]]
 - [[Fuel Types]]
 
   <details><summary> Engines </summary>
@@ -126,7 +125,12 @@
 
 - [[Armor Basics (WIP)]]
 - [[Material Types]]
+</details>
 
+<details><summary> Special </summary>
+
+- [[Crew Seats]]
+- [[Armor Analyzer]]
 </details>
 
 ---
