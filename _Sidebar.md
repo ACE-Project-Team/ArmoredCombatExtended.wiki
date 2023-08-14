@@ -137,14 +137,22 @@
 
 **Documentation**
 
-<details><summary> ACE Scripting </summary>
+<details><summary>E2 and Starfall Functions</summary>
 
 - [[Expression 2]]
 - [[Starfall]]
 
 </details>
 
+<details><summary>Code Contribution Guide</summary>
+
+- [[General Coding and Style Guidelines]]
 - [[Dynamic Sounds for Guns]]
-- Custom Engines
-	- [[Your First Custom Engines]]
-	- [[Custom Engine Types]]
+  <details><summary>Custom Engines</summary>
+
+  - [[Your First Custom Engines]]
+  - [[Custom Engine Types]]
+
+  </details>
+
+</details>
