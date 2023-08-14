@@ -144,7 +144,7 @@
 
 </details>
 
-<details><summary>Code Contribution Guide</summary>
+<details><summary>Modifying & Contributing to ACE</summary>
 
 - [[General Coding and Style Guidelines]]
 - [[Dynamic Sounds for Guns]]
