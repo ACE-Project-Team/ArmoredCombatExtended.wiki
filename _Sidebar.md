@@ -1,5 +1,5 @@
-<!-- Remeber when using <details> you have to leave a space between the summary section and the inside content, otherwise formatting is bad -->
-<!-- Also indentation will make it a code block so, dont -->
+<!-- Remember when using <details> you have to leave a space between the summary section and the inside content, otherwise formatting is bad -->
+<!-- Also indentation will make it a code block, so don't -->
 
 # [ACE Wiki](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki)
 
@@ -100,8 +100,8 @@
   - [[6-Speeds]]
   - [[8-Speeds]]
   - [[9-Speeds]]
-  - [[CVT's]]
-  - [[Clutchs]]
+  - [[CVTs]]
+  - [[Clutches]]
   - [[Regenerative Steering]]
 
   </details>
