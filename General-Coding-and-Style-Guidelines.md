@@ -1,7 +1,7 @@
 # ACE GLua Style Guidelines
 Some general information regarding how to make the linter happy, and how to not make your code ugly.
 
-As a general rule, try to stay close to the style of the file you're editing. If you're making a new file, check the [CFC Style Guidelines](https://github.com/CFC-Servers/cfc_glua_style_guidelines).
+As a general rule, try to stay close to the style of the file you're currently editing. If you're making a new file, check the [CFC Style Guidelines](https://github.com/CFC-Servers/cfc_glua_style_guidelines), ESPECIALLY the "General" section.
 
 If the above guidelines are too much to follow, at least keep the following sections in mind.
 
