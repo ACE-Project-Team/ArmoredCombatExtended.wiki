@@ -1,0 +1,36 @@
+# ACE GLua Style Guidelines
+Some general information regarding how to make the linter happy, and how to not make your code ugly.
+
+As a general rule, try to stay close to the style of the file you're editing. If you're making a new file, check the [CFC Style Guidelines](https://github.com/CFC-Servers/cfc_glua_style_guidelines).
+
+If the above guidelines are too much to follow, at least keep the following sections in mind.
+
+# Avoid making Marty cry by following these simple instructions below
+## No "Garry operators", use standard Lua operators
+Bad:
+```lua
+if Var1 && (Var2 || Var3) then
+    print("Done") // finished
+end
+```
+Good:
+```lua
+if Var1 and (Var2 or Var3) then
+    print("Done") -- finished
+end
+```
+
+## Magic Numbers
+ACE is plagued with these, we don't need more of them. Unit conversions and whatnot should be defined as variables before being used. At the very least, include a comment explaining why the magic number is needed.
+
+Bad:
+```lua
+local Penetration = Velocity * 39.3701 * 2.5
+```
+
+Good:
+```lua
+local MetersToInches = 39.3701
+local OPFactor = 2.5 -- Make shells more OP by this amount
+local Penetration = Velocity * MetersToInches * OPFactor
+```
