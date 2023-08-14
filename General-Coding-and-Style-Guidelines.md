@@ -21,7 +21,7 @@ end
 ```
 
 ## Magic Numbers
-ACE is plagued with these, we don't need more of them. Unit conversions and whatnot should be defined as variables before being used. At the very least, include a comment explaining why the magic number is needed.
+ACE is plagued with these, we don't need more of them. Unit conversions and whatnot should be specifically defined before being used.
 
 Bad:
 ```lua
