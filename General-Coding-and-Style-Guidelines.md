@@ -27,6 +27,8 @@ Bad:
 ```lua
 local Penetration = Velocity * 39.3701 * 2.5
 ```
+Worse:
+![image](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/assets/21130637/7a4d6060-6f35-456a-880b-6c8507615757)
 
 Good:
 ```lua
