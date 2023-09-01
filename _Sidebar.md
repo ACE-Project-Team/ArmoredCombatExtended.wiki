@@ -14,6 +14,7 @@
 
 <details><summary> Guns </summary>
 
+- [[Setup]]
 - [[Autocannons]]
 - [[Autoloaders]]
 - [[Anti-Tank Rifles]]
@@ -39,6 +40,7 @@
 - [[Missile and Bomb Guidance]]
 - [[Ordnance Fuze Types]]
 <!-- non rendering comment to separate lists -->
+- [[Setup]]
 - [[AAM - Air to Air Missiles]]
 - [[ARTY - Artillery Rockets]]
 - [[ASM - Air to Surface Missiles]]
@@ -55,6 +57,7 @@
 
 <details><summary> Ammo </summary>
 
+- [[Setup]]
 - [[Armor Piercing]]
 - [[High Explosive]]
 - [[Special]]
@@ -65,6 +68,7 @@
 
 <details><summary> Mobility </summary>
 
+- [[Setup]]
 - [[Fuel Types]]
 
   <details><summary> Engines </summary>
@@ -93,6 +97,7 @@
 
   <details><summary> Gearbox </summary>
 
+  - [[Setup]]
   - [[Differentials]]
   - [[Transfers]]
   - [[Automatics]]
@@ -114,6 +119,7 @@
 
 - [[Sensor and Radar types]]
 <!-- Another Non Render Comment -->
+- [[Setup]]
 - [[Anti-Missile Radars]]
 - [[Tracking Radars]]
 - [[IRST's]]
