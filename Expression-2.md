@@ -41,6 +41,7 @@
 - `acfLinks` - Returns all the entities which are linked to this entity through ACF.
 - `acfGetLinkedWheels` - Returns any wheels linked to this engine/gearbox or its children links.
 - `acfDragDiv` - Returns current ACF drag divisor.
+- `acfHeat` - Returns heat of an ACF entity
 
 ---
 ## Armor
