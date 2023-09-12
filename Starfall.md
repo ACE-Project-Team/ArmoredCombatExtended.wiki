@@ -19,7 +19,8 @@ This is just a very bad quickly copy pasted functions and descriptions straight 
 | acf_library.createAmmo(pos, ang, id, gun_id, ammo_id, frozen, ammo_data) | Creates a ammo box given the id                                                  |
 | acf_library.getAmmoSpecs(id)                                             | Returns the specs of the ammo                                                    |
 | acf_library.getAllAmmo()                                                 | Returns a list of all ammo types                                                 |
-| acf_library.getAllAmmoBoxes()                                            | Returns a list of all ammo boxes                                                 |
+| acf_library.getAllAmmoBoxes()                                            | Returns a list of all ammo boxes                                                 | acf_library.getVersion()                                            | Returns latest version of acf
+| acf_library.getCurrentVersion()                                            | Returns server version of acf
 
 | Function                          | Description                                                                                                                                      |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -120,7 +121,10 @@ This is just a very bad quickly copy pasted functions and descriptions straight 
 | :acfFuelLevel ()                  | Returns the amount of fuel in an ACF fuel tank or linked to engine as a percentage of capacity                                                   |
 | :acfFuelUse ()                    | Returns the current fuel consumption in liters per minute or kilowatts of an engine                                                              |
 | :acfPeakFuelUse ()                | Returns the peak fuel consumption in liters per minute or kilowatts of an engine at powerband max, for the current fuel type the engine is using |
-| :acfRadarData()                   | Returns a table containing the outputs you'd get from an ACF tracking radar, missile radar, or IRST                                              |
+| :acfRadarData()                   | Returns a table containing the outputs you'd get from an ACF tracking radar, missile radar, or IRST
+| :acfHeat()                   | Returns heat of an entity
+| :acfGetCrew()                   | Returns a table of all crewseats linked to an acf entity
+
 
 
 
