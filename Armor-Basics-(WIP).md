@@ -40,7 +40,7 @@ Any of these values will adjust the weight of your prop, so just keep in mind th
 
 Now that you know these simple tips, you are ready to armor props.
 
-- `Left click` to set the armor values to the prop which you are looking at. **Any armor data from the chosen prop will be overridden by your new settings**.
+- `Left click` to set the armor values to the prop which you are looking at. **Any armor data from the chosen prop will be overwritten by your new settings**.
 
 - `Right click` to copy the prop's current armor data which you are pointing at. Any armor data you have configured in your panel will be overridden by the props armor values. Useful to get info about the protection of an already edited prop.
 
