@@ -65,12 +65,24 @@ _Additional Note: Some commands could have a name change in future updates. This
 | [X] acf_ammomod | Adjust the ammo capacity size. Ammo crates dont rely on liquid shell concept so this could not work really                       |
 | [X]acf_gunfire  | Allows/disallows that ace guns can fire. If you dont want a combat centered environment on your server, leave this 0. Never used |
 
-
 ## Prop Protection
 
 | ConCmd        | Description                                               |
 | ------------- | --------------------------------------------------------- |
 | acf_enable_dp | Enables/disables the ACE Damage Protection on the server. |
+| ACF_SetPermissionMode | Sets a specific mode as the current permission mode for this map. This one will not be saved across sessions. |
+| ACF_SetDefaultPermissionMode | Sets the specific mode as the default permission mode for this map, which will be saved across sessions. |
+| ACF_ReloadPermissionModes | Forces a reload for all permission modes available on ACE. |
+
+## Safe Zone
+
+| ConCmd        | Description                                               |
+| ------------- | --------------------------------------------------------- |
+| ACF_AddSafeZone | Creates a safe zone with a name, according to a specific AABB box area. |
+| ACF_RemoveSafeZone | Deletes a specific safe zone according to its name. Keep in mind this wont take effect among sessions unless you save the safezones with the 'ACF_SaveSafeZones' command. |
+| ACF_SaveSafeZones | Saves all safe zones existing on the server. Any removed safezone previously saved in other moments will be removed as well. |
+| ACF_ReloadSafeZones | Reloads all safe zones on the server. |
+
 
 ## Client side
 
