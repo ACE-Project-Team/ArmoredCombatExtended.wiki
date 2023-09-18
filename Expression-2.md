@@ -26,14 +26,16 @@
 - `acfIsEngine` - Returns 1 if the entity is an ACF engine.
 - `acfIsGearbox` - Returns 1 if the entity is an ACF gearbox.
 - `acfIsGun` - Returns 1 if the entity is an ACF gun.
+- `acfIsRack` - Returns 1 if the entity is an ACF rack. `Only in the dev branch atm.`
+- `acfIsRadar` - Returns 1 if the entity is an ACF radar. `Only in the dev branch atm.`
 - `acfIsAmmo` - Returns 1 if the entity is an ACF ammo crate.
 - `acfIsFuel` - Returns 1 if the entity is an ACF fuel tank.
 - `acfActive(e:)` - Returns whether an ACF engine, ammo crate, or fuel tank is active.
 - `acfActive(e:n)` - Sets whether an ACF engine, ammo crate, or fuel tank is active.
 - `acfHitClip` - Returns 1 if hitpos is on a clipped part of prop.
-- `acfNameShort` - Returns the short name of an ACF entity.
-- `acfName` - Returns the full name of an ACF entity.
-- `acfType` - Returns the type of ACF entity.
+- `[/]acfNameShort` - Returns the short name of an ACF entity. `Improved functionality in the dev branch.`
+- `[/]acfName` - Returns the full name of an ACF entity. `Improved functionality in the dev branch.`
+- `[/]acfType` - Returns the type of ACF entity. `Improved functionality in the dev branch.`
 - `acfLinkTo` - Link various ACF components together.
 - `acfUnlinkFrom` - Unlink various ACF components.
 - `acfCapacity` - Returns the capacity of an ACF ammo crate or fuel tank.
@@ -74,6 +76,7 @@
 - `acfThrottle(e:)` - Gets throttle (0-100) for an ACF engine.
 - `acfThrottle(e:n)` - Sets throttle (0-100) for an ACF engine.
 - `acfFuelRemaining` - Returns the amount of fuel remaining for an ACF engine, in litres or kilowatt-hours.
+- `acfGetFuelTanks` - Returns a list of all the fuel tanks of an ACF Engine. `Only in the dev branch atm.`
 
 ---
 ## Gearboxes
@@ -117,6 +120,8 @@
 - `acfMagRounds` - Returns the rounds remaining in the magazine of an ACF weapon.
 - `acfAmmoCount` - Returns the number of rounds in active ammo crates linked to an ACF weapon.
 - `acfTotalAmmoCount` - Returns the number of rounds in all ammo crates linked to an ACF weapon.
+- `acfGetAmmoCrates` - Returns a list of all the ammo crates of an ACF Weapon. `Only in the dev branch atm.`
+- `acfGetCrew` - Returns a list of all the crew seats of an ACF Entity. `Only in the dev branch atm.`
 ---
 ## Ammunition
 - `acfRounds` - Returns the number of rounds in an ACF ammo crate.
@@ -128,7 +133,7 @@
 - `acfFLSpikes` - Returns the number of projectiles in a flechette round.
 - `acfFLSpikeRadius` - Returns the radius (in mm) of the spikes in a flechette round.
 - `acfFLSpikeMass` - Returns the mass of a single spike in a FL round in a crate or gun.
-- [/]`acfPenetration` - Returns the penetration of an AP, APHE, HEAT or FL round in an ACF ammo crate or weapon.
+- [/]`acfPenetration` - Returns the penetration of an AP, APHE, HEAT or FL round in an ACF ammo crate or weapon. `Improved functionality in the dev branch.`
 - `acfBlastRadius` - Returns the blast radius of an HE, APHE, or HEAT round in an ACF ammo crate or weapon.
 - `acfDragCoef` - Returns the drag coefficient of ammo in an ACF ammo crate or weapon.
 
