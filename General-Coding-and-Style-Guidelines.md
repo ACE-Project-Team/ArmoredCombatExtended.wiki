@@ -6,7 +6,7 @@ As a general rule, try to stay close to the style of the file you're currently e
 If the above guidelines are too much to follow, at least keep the following sections in mind.
 
 # Avoid making Marty cry by following these simple instructions below
-## No "Garry operators", use standard Lua operators
+## No "Garry operators"/C-style operators, use standard Lua!
 Bad:
 ```lua
 if Var1 && (Var2 || Var3) then
