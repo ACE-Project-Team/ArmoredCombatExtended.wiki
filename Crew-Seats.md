@@ -9,7 +9,7 @@ This seat represents the driver of the vehicle, and boosts the horsepower of the
 This seat represents the gunner of the vehicle, and reduces the spread of the linked gun, improving its accuracy by 50%.
 
 ### Loader: 
-This seat represents the loader of the vehicle, and helps to reduce reload times. You can have up to 3 loaders per gun (except for automatic and autoloader cannons, which do not require loaders). A gunner must be present before loaders can be used. Each loader reduces loading time by 25%, with a maximum reduction of 75% when using 3 loaders.
+This seat functions as the vehicle's loader, significantly reducing reload times. With a loader in place, your gun can achieve its maximum firing rate. However, loaders, being human, have limitations and can become fatigued. Their stamina is influenced by factors such as bullet mass and the distance between the gun and the ammunition source. The advantage is that you can employ multiple loaders, allowing them to take turns and swap out when one becomes tired.
 
 * To use the crew, simply link the ACE entity to the designated crew member, as is done with most ACE entities.
 For example, to use a gunner, right-click on the gun and then right-click on the gunner member.
