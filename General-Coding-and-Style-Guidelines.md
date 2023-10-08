@@ -35,3 +35,8 @@ local MetersToInches = 39.3701
 local OPFactor = 2.5 -- Make shells more OP by this amount
 local Penetration = Velocity * MetersToInches * OPFactor
 ```
+
+## What is linter looking for?
+1. We use tabs instead of spaces
+2. Consistency 
+Find other here: https://github.com/MartyX5555/ACE-Dev/blob/master/.glualint.json
