@@ -33,9 +33,9 @@
 - `acfActive(e:)` - Returns whether an ACF engine, ammo crate, or fuel tank is active.
 - `acfActive(e:n)` - Sets whether an ACF engine, ammo crate, or fuel tank is active.
 - `acfHitClip` - Returns 1 if hitpos is on a clipped part of prop.
-- `[/]acfNameShort` - Returns the short name of an ACF entity. `Improved as git 488`
-- `[/]acfName` - Returns the full name of an ACF entity. `Improved as git 488`
-- `[/]acfType` - Returns the type of ACF entity. `Improved functionality in the dev branch.`
+- `acfNameShort` - Returns the short name of an ACF entity. `Improved as git 488`
+- `acfName` - Returns the full name of an ACF entity. `Improved as git 488`
+- `acfType` - Returns the type of ACF entity. `Improved functionality in the dev branch.`
 - `acfLinkTo` - Link various ACF components together.
 - `acfUnlinkFrom` - Unlink various ACF components.
 - `acfCapacity` - Returns the capacity of an ACF ammo crate or fuel tank.
@@ -109,7 +109,7 @@
 - `acfIsReloading` - Returns 1 if an ACF weapon is reloading.
 - `acfReady` - Returns 1 if an ACF weapon is ready to fire.
 - `acfMagSize` - Returns the magazine capacity of an ACF weapon.
-- [/] `acfMagfReloadTime` - Returns time it takes for an ACF weapon to reload magazine.
+- `acfMagReloadTime` - Returns time it takes for an ACF weapon to reload magazine.
 - `acfReloadTime` - Returns time to next shot of an ACF weapon.
 - `acfReloadProgress` - Returns number between 0 and 1 which represents reloading progress of an ACF weapon. Useful for progress bars.
 - `acfSpread` - Returns the spread of an ACF weapon.
