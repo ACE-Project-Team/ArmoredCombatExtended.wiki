@@ -35,6 +35,7 @@ Here are the official ACE rules with the purpose of bringing a challenge and bal
 - **Respect crew orientation.** Doing Jenga can be funny, but don't put seats upside down. See [this](https://warthunder.com/upload/image/!%202015%20NEWS/April/Sherman/shot%202015_04_08%2017_57_32.jpg) as reference.
 
 - **Keep your view pos close to your vehicle.** Your camera position must be attached to your vehicle and nothing else. Be reasonable.
+- **If you make your entities invisible, then there has to be accurate(fair) enouch representation of the entity itself.** So if you have 5 120mm SBC invisible all stacked up together and they are invisible and only represtended by 1 of the guns, this also counts as illegal.
 
 ***
 
