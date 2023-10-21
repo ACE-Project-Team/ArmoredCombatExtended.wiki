@@ -4,7 +4,7 @@
 # [ACE Wiki](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki)
 
 ### Addon Information
-- [[ACE Official Guidelines]]
+- [[ACE Official Rules]]
 - [[Fixing Common Issues]]
 - [[Incompatible Addons]]
 - [[Console Commands List]]
