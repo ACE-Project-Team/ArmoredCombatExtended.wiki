@@ -2,8 +2,6 @@
 
 - **Anti-missile:** special ent meant on find all flying missiles on specific area, according if radar is directional or spherical. Data is given as array, giving positions, entities and velocities.
 
-     **ACE** has 3 different sizes, Small **200** m, Medium **400** m, Large **800** m
-
 - **Tracking radar:** This device will scan for vehicles in front of itself and will provide the data as array, giving positions, entities and velocities. Inaccuracy. Search Cone can be redacted to increase accuracy.
 
 ## Sensors
