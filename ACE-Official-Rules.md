@@ -36,7 +36,7 @@ These are the rules, or rather guidelines, designed to introduce challenge and b
 - **Keep crew orientations realistic.** Doing Jenga can be funny, but don't put seats upside down. See [this](https://warthunder.com/upload/image/!%202015%20NEWS/April/Sherman/shot%202015_04_08%2017_57_32.jpg) as reference.
 
 - **Keep your camera close to your vehicle.** Your camera position must be attached to your vehicle and nothing else. No bird's-eye view cameras.
-- **If you make any entities invisible, there has to be accurate and reasonable visual representation of them.** If you have 4 guns, don't make them invisible and put one visual gun in their place.
+- **If you make any entities invisible, there has to be accurate and reasonable visual representation of them.** If you have 4 guns, don't make them invisible and put one visual gun in their place. This includes all types of armor.
 
 ***
 
