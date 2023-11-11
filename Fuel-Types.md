@@ -1,4 +1,3 @@
-Hello Bois, im YumaJero and im here to talk more about fuel types
 ## Diesel
 * Increases engine power by 25%
 * When an armor-piercing shell hits the fuel tank the fuel tank **breaks**, when hit by HEAT or HE the fuel tank **explodes**
