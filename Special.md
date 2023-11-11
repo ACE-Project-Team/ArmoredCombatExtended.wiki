@@ -1,4 +1,3 @@
-Hello Bois, im YumaJero And I'm here to tell you about special shells
 ## Flechette
 This type of ammo used special to cover larger territory per 1 shot.
 
