@@ -23,7 +23,7 @@ These are the rules, or rather guidelines, designed to introduce challenge and b
 
 - **Don't fading door your internal components.**
 > [!NOTE]
-> Using fading door simply as a way to service the vehicle _when building it_ is fine.
+> Using fading door simply as a way to service the vehicle _when building is fine.
 
 - **Build efficiently.** Use **[Prop2Mesh](https://steamcommunity.com/sharedfiles/filedetails/?id=2458909924&searchtext=p2m)** to decorate and use the parent tool to keep props together. Avoid using:
     - Welds
