@@ -38,5 +38,6 @@ local Penetration = Velocity * MetersToInches * OPFactor
 
 ## What is linter looking for?
 1. We use tabs instead of spaces
-2. Consistency 
-Find other here: https://github.com/MartyX5555/ACE-Dev/blob/master/.glualint.json
+2. Consistency
+
+Find others here: https://github.com/MartyX5555/ACE-Dev/blob/master/.glualint.json
