@@ -24,7 +24,7 @@ Errors could be due to multiple reasons, the main issue is one of the main ACE f
 - Ensure you only have ONE instance of ACF/ACE installed
 - Disable all addons except for Wiremod and NADmod and restart your game
     - If this fixes it, one of your addons was conflicting with ACE
-    - If this does NOT fix it, and you are using the workshop version, uninstall ACE and run `menu_cleanupgmas` in the console. Reinstall ACE and see if the issue is fixed. If not, you should contact me.
+    - If this does NOT fix it, and you are using the workshop version, uninstall ACE and run `menu_cleanupgmas` in the console. Reinstall ACE and see if the issue is fixed. If not, you should contact developers.
 
 ---
 
