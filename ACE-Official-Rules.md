@@ -11,7 +11,7 @@ These are the rules, or rather guidelines, designed to introduce challenge and b
 
 - **Build your armor protection using props.** This means `prop_physics` and `primitive_shape` only.
 
-- **Do not modify entities using in-game scripting like E2 or Starfall.** This is including, but not limited to:
+- **Do not modify *any* entities using in-game scripting like E2 or Starfall.** This is including, but not limited to:
     - Editing mass
     - Applying any type of force
     - Making entities non solid
@@ -23,35 +23,37 @@ These are the rules, or rather guidelines, designed to introduce challenge and b
 
 - **Don't fading door your internal components.**
 > [!NOTE]
-> Using fading door simply as a way to service the vehicle _when building is fine.
+> Using fading door simply as a way to service the vehicle _when building_ is fine.
 
 - **Build efficiently.** Use **[Prop2Mesh](https://steamcommunity.com/sharedfiles/filedetails/?id=2458909924&searchtext=p2m)** to decorate and use the parent tool to keep props together. Avoid using:
-    - Welds
-    - No-collide between 2 props via left click
+    - Excessive welding
     - More than 100 constraints per dupe
     - More than 20 physical props
-    - More than 150 props in total (including physical ones)
-    - Wire/SF holograms as decoration
+    - More than 150 visible entities in total (including physical ones)
+    - E2/SF holograms as decoration - all decorations should be meshed if possible
 
 - **Keep crew orientations realistic.** Doing Jenga can be funny, but don't put seats upside down. See [this](https://warthunder.com/upload/image/!%202015%20NEWS/April/Sherman/shot%202015_04_08%2017_57_32.jpg) as reference.
 
 - **Keep your camera close to your vehicle.** Your camera position must be attached to your vehicle and nothing else. No bird's-eye view cameras.
 - **If you make any entities invisible, there has to be accurate and reasonable visual representation of them.** If you have 4 guns, don't make them invisible and put one visual gun in their place. This includes all types of armor.
 
+- **All critical components must be *inside* your vehicle.** This includes all I/O and logic-related wiremod entities, such as pod controllers and E2s/Starfalls.
+
 ***
 
 ## Aircraft:
 - **You must use the pilot seat provided by ACE.**
 
-- **Keep weight reasonable.** For an aircraft, a 20 ton limit is a good deal, exceptions are applicable.
+- **Keep weight realistic.** For custom aircraft, try to aim for a weight similar to real-world aircraft of the same class.
 
 - **Aircraft have very little armor in most cases.** 30mm should be your limit, and be around the cockpit only.
 
-- **Aircraft should fly realistically.** This means they should stall at low speed, and not be able to pull 50 Gs at high speed.
+- **Aircraft should fly realistically.** This means they should stall at low speed, and not turn on a dime like helicopters.
 
-- **The aircraft functionality must be affected by the damage.**
+- **The aircraft functionality must be affected by damage.**
     - A completely lost wing in a plane must render it uncontrollable.
     - Losing the tail rotor in a helicopter should immediately cause a loss of control in the yaw axis.
+    - Internal ammo detonations should have a near-guaranteed chance of destroying the vehicle - no compartmentalizing.
 
 ***
 
@@ -71,11 +73,11 @@ These are the rules, or rather guidelines, designed to introduce challenge and b
 
 ## General combat guidelines:
 
-- **Don't shoot/track at your opponents** if they:
+- **Don't shoot at/track/pre-aim your opponents** if they:
     - Have flipped and are trying to unflip their vehicle
     - Have just spawned
     - Are using an aircraft and haven't got off the ground yet
 
 - **Don't clip your guns inside of other vehicles to bypass their armor.**
 
-- **Don't use non-ACE tracking systems, such as ones made in E2 or Starfall.** If you want to track targets, use the IRST or tracking radar entities.
+- **Don't use non-ACE tracking systems, such as ones made in E2 or Starfall.** If you want to track targets, use the IRST or tracking radar entities. This is non-negotiable.
