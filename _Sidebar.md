@@ -8,6 +8,7 @@
 - [[Fixing Common Issues]]
 - [[Incompatible Addons]]
 - [[Console Commands List]]
+- [[History Of The Project]]
 
 ---
 ### Using ACE
@@ -160,7 +161,6 @@
   - [[Custom Engine Types]]
 
   </details>
-- [[History Of The Project]]
 </details>
 
 ---
