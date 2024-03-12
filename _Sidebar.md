@@ -166,7 +166,7 @@
 ---
 
 ### Utilities
-<details><summary> ACE Utilities </summary>
+<details><summary> Tools </summary>
 
 - [[ACE Main Menu]]
 - [[ACE Armor Properties]]
