@@ -174,3 +174,21 @@
 - [[ACE Copy Tool]]
 - [[ACE Third Person View Fixer]]
 </details>
+
+<details><summary> Dupes (Preloads)</summary>
+
+  <details><summary> Useful Tools </summary>
+
+  - [[Armor Analyzer]]
+  - [[Armor Stand]]
+  </details>
+
+  <details><summary> Tank Models </summary>
+
+  - [[CV90SC]]
+  - [[ITPSV 90]]
+  - [[Type 90]]
+  - [[Wiesel 1A2]]
+  </details>
+</details>
+
