@@ -1,6 +1,6 @@
 # History of ACE (Armored Combat Extended)
 
-## Origins
+## Origins (2015-2017)
 By the late 2015-2017s, the original ACF project (later referred to as ACF-2 to distinguish it from newer iterations) had sadly fallen into a state of stagnation. Despite a dedicated community of players, there had been little in the way of major code updates, bug fixes, or additions of contemporary vehicle systems and technologies. Seeing this as an opportunity, a modder named RDC (Red Deadly Creeper) decided to create his own fork called ACE to revitalize and advance the aging project. With the opening of its GitHub repository on September 4, 2018, ACE officially embarked on its journey towards redefining the landscape of armored combat within GMOD. Interestingly, prior to making ACE open source, RDC had already been playtesting it on a private server run by another server owner and a current* ACE developer named Cheezus. This was the first server to ever host the early ACE modification, though it didn't last too long at the time due to conflicts between RDC's vision and the existing playerbase.
 
 Around this same period in 2018, RDC also joined the very popular AWM Builders server community, which had been using its own custom modded version of the original ACF to facilitate advanced armored vehicle construction.
@@ -29,7 +29,7 @@ Over the next two years, ACE's popularity and active user base continued rapidly
 ## 2024 Transition
 In late 2023, a shocking development occurred when RDC, the original creator, suddenly returned to the ACE project after years of absence. RDC had originally departed at the end of 2020, leaving ACE's future in jeopardy until Marty took over as lead developer.
 
-However, RDC's return and attempts to reassert his influence were not seamless[2]. Conflicts quickly arose between him and Marty, particularly over why old code that RDC created was changed to different systems and the coding standards. Coding standards were mostly changed by the influence of Cheezus. He is very much known for his good-quality code. He was the one who had added the quality standars, the linter etc. Marty vehemently disagreed with RDC's approach, viewing it as disruptive to the structures and processes he had established over the past three years. Unable to resolve these fundamental clashes in vision and philosophy, Marty ultimately made the difficult decision to step down from his lead developer role in early 2024. To help maintain stability and a clear direction for ACE moving forward after Marty's exit, KemGus took on an oversight role that he termed "CEO," though he himself was no longer an active code contributor. KemGus had been involved with ACE since the earliest days working alongside RDC, but had mainly handled community management rather than development.
+However, RDC's return and attempts to reassert his influence were not seamless[2]. Conflicts quickly arose between him Marty and Cheezus[3], particularly over why old code that RDC created was changed to different systems and the coding standards. Coding standards were mostly changed by the influence of Cheezus. He is very much known for his good-quality code. He was the one who had added the quality standars, the linter etc. Marty vehemently disagreed with RDC's approach, viewing it as disruptive to the structures and processes he had established over the past three years. Unable to resolve these fundamental clashes in vision and philosophy, Marty ultimately made the difficult decision to step down from his lead developer role in early 2024. To help maintain stability and a clear direction for ACE moving forward after Marty's exit, KemGus took on an oversight role that he termed "CEO," though he himself was no longer an active code contributor. KemGus had been involved with ACE since the earliest days working alongside RDC, but had mainly handled community management rather than development.
 
 KemGus' goal as the new "CEO" was to prevent the project from drifting into stagnation or descending into anarchy by acting as a final authority to resolve disputes between developers like the returning RDC and Marty. He also aimed to create an environment that would allow Marty to continue making code contributions to ACE without being frequently obstructed or demotivated by conflicts with RDC.
 
@@ -107,11 +107,11 @@ You do a great job creating polished framework code.
 But it’s the little things that irritate me like These new Sweps ffs were released in a completely unusable state which made infantry combat a joke. And having to argue for hours about how bad it was.
 
 I appreciate what you’ve done especially to polish things but I got stuff done and knew how to balance around gameplay
+</details>
+
 <details>
-
 <summary>[3]An example of Cheezus' arguing with RDC over the SWEPs and the way things go with addon developing:</summary>
-
-damn did somebody shit in your cereal today
+Cheezus - damn did somebody shit in your cereal today
 you need to look at what your vision for things is vs what the community likes, yes the sweps are not balanced at the moment but the old code was horrific and I was not going to touch it with a 10ft pole
 alongside the old handling being uhhhhh
 <details>
