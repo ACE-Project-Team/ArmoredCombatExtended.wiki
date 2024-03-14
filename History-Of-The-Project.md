@@ -25,7 +25,7 @@ In addition to the technical work, Marty and KemGus also spearheaded a restructu
 ## Gaining Popularity (2022-2023)
 With a heavy emphasis on polish, refinement, and overall quality thanks to Marty's initiatives, ACE was able to have a successful wide public release on the Steam Workshop platform in 2022. Promotional videos showcasing ACE's capabilities were produced in coordination with the AWM Builders community, a long-time core user base. This concentrated marketing push helped drive substantial interest, with ACE being featured on Steam's trending addon list for a period.
 
-Over the next two years, ACE's popularity and active user base continued rapidly expanding. By early 2024, the project had amassed over 6,000 subscribers on the Steam Workshop, with that number steadily growing. During this period, new developers and contributors like "Cheezus" joined the core ACE team alongside Marty, implementing key improvements and taking ownership over certain components.
+ACE's popularity and active user base continued rapidly expanding. More and more people started to switch to using ACE from other frameworks (like ACF-2 and ACF-3) as well as new players started to come more frequently. This was arise of the media content done by the users as well as project itself, having significant growth in the users amount in discord, steam and servers, that used ACE as their primary/secondary addon.
 
 ## 2024 Transition
 In late 2023, a shocking development occurred when RDC, the original creator, suddenly returned to the ACE project after years of absence. RDC had originally departed at the end of 2020, leaving ACE's future in jeopardy until Marty took over as lead developer.
@@ -40,18 +40,23 @@ In communications reaffirming the transition plan, KemGus implored RDC, Marty, a
 
 Under the new structure, KemGus would provide guidance of the addon and provide the vision for the future of ACE and continue managing the community and the argues between developers themselves, while developers like RDC, Marty and Cheezus would work on ACE with the enjoy. It is also important to mention the part that in the late 2023 the developer team decided to open up dev chat to a chosen number of people that any developer thought could be useful with providing feedback. That allowed to bring more life into development as well as bringing more joy to the new contributors that have been very helpful last year with models and feedback, as well as developers themselves. 
 
+By early 2024, the project had amassed over 6,000 subscribers on the Steam Workshop, with that number steadily growing. During this period, new developers and contributors like "Cheezus" joined the core ACE team alongside Marty, implementing key improvements and coding standards, bringing some quality in the work of developers and actively emphasizing the importance of long-term coding and future proofing. 
 
 ## Relationship with ACF-2 Developer team
 ACE started off at the time that original ACF had slowed down. There was never a conflict between RDC and the existing ACF contributors / developers. RDC used to be a part of the friend group of the original ACF developers and contributors. ACE used to get contributions from people like Ferv in the early stages of its development.
 
 
-## Relationship with ACF-3 Developer team
+## Relationship with ACF-3 Community and its leadership
 It's important to start this long story with a small introduction. ACE has appeared *before* ACF-3 did. 
+Despite confusion surrounding its identity in comparison to ACF-2.5 and ACF-3, ACE garnered widespread acclaim and support from the user base. The reception of ACE underscored its unique value proposition and solidified its position as a standalone project with a dedicated following. As ACE continued to evolve and thrive, it became increasingly evident that it was not simply an extension of previous frameworks but a distinct entity with its own trajectory and aspirations. From its inception, ACE set out to address specific shortcomings and introduce novel features not present in any previous iterations of ACF. Unlike ACF-3, which aimed to refine and optimize the existing codebase of ACF 2, ACE sought to push the boundaries of the existing code base and fixing it when necessary. This approach was marked by ACF-3 community and its developers as harmful as it harms ACE long term. It is important to note that the ideas behind balancing, features and so on are very different for ACF-3 and ACE, while ACF-3 stays very conservative, ACE is trying to find new ways how to balance modern real life weaponries, mobily systems and so on, so people could build modern stuff as well as old contraptions if they wanted to. 
 
+Relationship with ACF-3 developers was never smooth but never tense. It was just 2 different views and approaches on how things should go. At some point two teams almost managed to have a deal, where ACE would switch to ACF-3 core as a base, while having all other features and solutions as they used to. But there was always some disagreement in almost all cases. ACF-3 wanted ACE as an addon, bringing up the argument, that ACE is just about features, while ACE side was denying that. Ideally ACE team wanted to merge teams together two, so the constant recreation of the wheel by both teams would stop and the effectiveness would break the boundaries and the progress would go through the roof, where ACF-3 team never had a clear answer on that. Later on, some members of the influencers of the ACE as well as ACF-3 side had some personal tension and they mentioned that they would never work with the opposite team. So it came down to a point, where ACE is its own framework, as well as ACF-3, with different ideas and approached but with the same origin. 
 
 ---
 
 "*" - citation / source needed
+
+Notes: This wiki page may be viewed subjective and that's the view that people from ACE developer's group currently have.
 
 Sources:
 <details>
