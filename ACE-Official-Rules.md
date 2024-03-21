@@ -11,11 +11,12 @@ These are the rules, or rather guidelines, designed to introduce challenge and b
 
 - **Build your armor protection using props.** This means `prop_physics` and `primitive_shape` only.
 
-- **Do not modify *any* entities using in-game scripting like E2 or Starfall.** This is including, but not limited to:
+- **Do not modify *any* entities using things such as E2, Starfall, Gates, or anything of the sort.** This is including, but not limited to:
     - Editing mass
     - Applying any type of force
     - Making entities non solid
     - Changing visibility
+    - Brakes that instantly bring your vehicle to a stop
 
 - **Be reasonable.** Don't make a monowheel tank with a floating turret, or have your main armament be 20 mortars spamming HE.
 
