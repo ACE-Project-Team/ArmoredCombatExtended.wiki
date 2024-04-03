@@ -13,3 +13,7 @@ Entities that produce (have) heat:
 * Engines
 * Sensors
 * Moving contraptions*
+
+Heat can be reduced via:
+* Controlling rate of fire of guns 
+* Increasing the weight of the entity
