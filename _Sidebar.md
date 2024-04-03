@@ -140,6 +140,12 @@
 - [[Armor Analyzer]]
 </details>
 
+<details><summary> Gameplay features </summary>
+
+- [[Heat system]]
+
+</details>
+
 ---
 
 **Documentation**
