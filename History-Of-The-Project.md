@@ -1,5 +1,5 @@
 # History of ACE (Armored Combat Extended)
-> This article was made specifically for people to understand the long story of ACE to have a complete view about the addon, it's community and the problems it has faced, as well as breaking down myths and theories.
+> This article was made specifically for people to understand the long story of ACE to have a complete view about the addon, it's community and the problems it has faced, as well as breaking down myths and theories. And also includes every important person to the ACE project, that has some sort of impact.
 
 ## Origins (2015-2017)
 By the late 2015-2017s, the original ACF project (later referred to as ACF-2 to distinguish it from newer iterations) had sadly fallen into a state of stagnation. Despite a dedicated community of players, there had been little in the way of major code updates, bug fixes.. Seeing this as an opportunity, a modder named RDC (Red Deadly Creeper) decided to create his own fork called ACE to revitalize and advance the aging project. Irritated with the stagnation of ACF2, RDC began work on a new addon.
@@ -51,3 +51,10 @@ ACE started off at the time that original ACF had slowed down. There was never a
 
 ## Confusion about ACE's state 
 It's important to start this long story with a small introduction. ACE was the first project that continued the work on the ACF, before any other project did like ACF-3. Despite confusion surrounding its identity in comparison to so called "ACF-2.5" and ACF-3, ACE garnered widespread acclaim and support from the user base. The reception of ACE underscored its unique value proposition and solidified its position as a standalone project with a dedicated following. As ACE continued to evolve, it became increasingly evident that it was not simply an extension of previous frameworks but a distinct entity with its own trajectory, history and community. From its inception, ACE set out to address specific shortcomings and introduce novel features not present in any previous iterations of ACF. Unlike ACF-3, which aimed to refine and optimize the existing codebase of ACF 2, ACE sought to push the boundaries of the existing code base and fixing it when necessary. So we believe that it is incorrect to call ACE ACF-2.5 or just an extension of the original ACF. It is also important to note, that nobody agreed with us regarding other projects having a "version number" after the name.
+
+# Important people
+> remember these people, as they've made the project better by contributing.
+
+Winners of ACE Dupe Contest:
+Chiyo (Wiezel1a2, itpsv90)
+Doitsu (type90, cv90sc) 
