@@ -56,5 +56,5 @@ It's important to start this long story with a small introduction. ACE was the f
 > remember these people, as they've made the project better by contributing.
 
 Winners of ACE Dupe Contest:
-Chiyo (Wiezel1a2, itpsv90)
-Doitsu (type90, cv90sc) 
+- Chiyo (Wiezel1a2, itpsv90)
+- Doitsu (type90, cv90sc) 
