@@ -58,3 +58,10 @@ It's important to start this long story with a small introduction. ACE was the f
 Winners of ACE Dupe Contest:
 - Chiyo (Wiezel1a2, itpsv90)
 - Doitsu (type90, cv90sc) 
+
+Winners of the content related contest 16.06.2024
+So, the winners in categories are:
+- Rebel with his awesome HL2 Sweps conversion to ACE SWEP base 
+- hideki for posting fun videos 
+- Doitsu Ryoku With his awesome as always namer ifv ⁠Namer 30 IFV (The good version)
+- Firstgamerable  and Maccnificient Mac  With a good quality video content and server management
