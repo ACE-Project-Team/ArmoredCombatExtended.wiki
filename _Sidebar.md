@@ -137,7 +137,6 @@
 <details><summary> Special </summary>
 
 - [[Crew Seats]]
-- [[Armor Analyzer]]
 </details>
 
 <details><summary> Gameplay features </summary>
