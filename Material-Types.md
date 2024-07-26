@@ -1,4 +1,5 @@
 ACF always had RHA as its armor material for each part of a tank, meaning limited mechanics with some round types like HEAT, or making some fake composite armor just adjusting its health. ACE instead, brings you another 5 different types of materials that will bring you some benefits with them. This page will talk about materials that ace uses.
+#Outdates, use menu information instead.
 
 > To change the material, go to the "Armor Properties" tool and choose the desired material in a box called "Material"
 
