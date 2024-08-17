@@ -1,7 +1,7 @@
 <!-- Remember when using <details> you have to leave a space between the summary section and the inside content, otherwise formatting is bad -->
 <!-- Also indentation will make it a code block, so don't -->
 
-# [ACE Wiki](https://github.com/RedDeadlyCreeper/ArmoredCombatExtended/wiki)
+# [ACE Wiki](https://github.com/ACE-DevTeam/ArmoredCombatExtended/wiki)
 
 ### Addon Information
 - [[ACE Official Rules]]
