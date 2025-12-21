@@ -159,6 +159,7 @@
 <details><summary>Modifying & Contributing to ACE</summary>
 
 - [[General Coding and Style Guidelines]]
+- [[ACE Menu System - Add Your Entities]]
 - [[Dynamic Sounds for Guns]]
   <details><summary>Custom Engines</summary>
 
